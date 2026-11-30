@@ -38,7 +38,7 @@ Use the table as the single routing owner. For a settled, bounded change, work f
 | Localization, multiple scripts, RTL/bidi or locale-sensitive numbers, dates, time zones, money, units and sorting | [internationalization.md](references/internationalization.md) |
 | Persian language/script or Iranian-local behavior | [persian-rtl.md](references/persian-rtl.md), alongside applicable general internationalization guidance; RTL alone does not imply Persian/Iran |
 | The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant web, mobile/native or desktop section |
-| Novel, complex or consequential interaction, prototype fidelity, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
+| Novel, complex or consequential interaction, a decision about the fidelity needed to test a prototype, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
 | Information architecture, navigation/findability, search/filter/sort/facets, multi-step flows or composite widgets | [information-architecture.md](references/information-architecture.md) |
 | User-facing permission, consent, privacy, consequential choice or deceptive/obstructive behavior | [trust-agency.md](references/trust-agency.md) |
 | Reusable token/component contracts, themes, extension rules or system-wide migration | [design-systems.md](references/design-systems.md); local reuse alone does not require system architecture |

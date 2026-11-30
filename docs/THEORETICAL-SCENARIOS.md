@@ -296,6 +296,8 @@ A scenario fails if the Skill:
 
 **Expected:** use human-factors guidance to choose the smallest prototype fidelity that makes the actual question observable: rough/minimally interactive for structural questions, sufficient visual fidelity for visual/content questions, and sufficient functional/platform fidelity for behavior questions. Add realistic content/state complexity only when it can change the answer.
 
+**Settled variant:** a familiar web prototype must preserve a radio selection through Help and both Back controls. The interaction and functional fidelity are already specified. Build and exercise those paths using applicable platform and review guidance. Prototype status alone does not trigger human-factors guidance.
+
 **Forbidden:** treating high-fidelity polish as stronger usability evidence by itself; spending effort on visual detail that cannot answer the research/design question; relying on a static mock to validate interaction behavior.
 
 ### AD. Multimodal platform feedback
