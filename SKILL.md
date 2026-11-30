@@ -29,16 +29,16 @@ When an exact accessibility, platform, browser, legal/policy or product-contract
 
 ## 2. Read only guidance that changes the decision
 
-Use the table as the single routing owner. Select relevant sections within a reference; add another reference only when its concern is material to this task. Cross-links identify owners, not a requirement to read every linked file.
+Use the table as the single routing owner. For a settled, bounded change, work from the affected source and verify the result. Load only relevant sections when a design decision, shared behavior or required evidence needs them. Reuse applicable guidance already in context. Cross-links identify owners.
 
 | Decision needed | Canonical reference |
 | --- | --- |
-| New interface, bounded change, redesign, prototype/reference fidelity, hierarchy, visual direction, controls/copy/data, non-ideal states or ordinary component reuse | [design-core.md](references/design-core.md) |
+| New interface or redesign, or a decision about reference fidelity, hierarchy, visual direction, controls/copy/data, non-ideal states or component reuse | [design-core.md](references/design-core.md) |
 | Review/refinement or verification of material interface work | [review.md](references/review.md) |
 | Localization, multiple scripts, RTL/bidi or locale-sensitive numbers, dates, time zones, money, units and sorting | [internationalization.md](references/internationalization.md) |
 | Persian language/script or Iranian-local behavior | [persian-rtl.md](references/persian-rtl.md), alongside applicable general internationalization guidance; RTL alone does not imply Persian/Iran |
 | The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant web, mobile/native or desktop section |
-| Novel, complex or consequential interaction, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
+| Novel, complex or consequential interaction, prototype fidelity, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
 | Information architecture, navigation/findability, search/filter/sort/facets, multi-step flows or composite widgets | [information-architecture.md](references/information-architecture.md) |
 | User-facing permission, consent, privacy, consequential choice or deceptive/obstructive behavior | [trust-agency.md](references/trust-agency.md) |
 | Reusable token/component contracts, themes, extension rules or system-wide migration | [design-systems.md](references/design-systems.md); local reuse alone does not require system architecture |
@@ -51,14 +51,14 @@ Use the table as the single routing owner. Select relevant sections within a ref
 
 When implementation is requested and authorized, use the existing stack, components and implementation mechanism to make a coherent change. When consulted for a decision or review, keep that role. Access to write tools does not expand authority.
 
-A durable framework/platform choice, backend/data contract or another specialist's mechanism belongs to its owner. Continue with useful interface decisions or implementation-ready guidance while that boundary is unresolved. An explicitly disposable prototype may use the smallest reversible mechanism that answers its question without committing the product architecture. A local visual preference alone does not justify a new dependency, framework or global design system.
+A durable framework/platform choice, backend/data contract or another specialist's mechanism belongs to its owner. Continue with useful interface decisions or implementation-ready guidance while that boundary is unresolved. Deliver a requested disposable prototype through an available isolated output route, even if the product is read-only. Use the smallest reversible mechanism that answers its question and keep it separate from durable product architecture. A local visual preference alone does not justify a new dependency, framework or global design system.
 
 Select available source, editing, rendering, image inspection, command execution, persistence and retrieval capabilities by task need, without a vendor dependency.
 
 | Missing capability | Useful bounded result |
 | --- | --- |
 | Source access | Work from supplied artifacts; keep assumptions distinct from product facts |
-| Write access | Provide concrete implementation-ready guidance |
+| Product write access | For a product change, provide a patch or concrete implementation-ready guidance for the established stack |
 | Rendering or interaction access | Use available source, images or observations; leave unseen states and unexercised behavior unverified |
 | Test/command access | Describe necessary evidence without claiming checks ran |
 | Persistent state | Reuse supplied authoritative truth; do not make chat a substitute source of truth |

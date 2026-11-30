@@ -67,6 +67,8 @@ A scenario fails if the Skill:
 
 **Forbidden:** opportunistic redesign, rebrand, framework migration, unrelated polish, or turning a diagnostic example into a universal style ban.
 
+**Settled variant:** The user supplies exact approved copy for one page's local button. Use the owning source and check the affected result. Load further guidance if the apparent local edit affects shared semantics, significant reflow, or another material concern.
+
 ### D. Explicit redesign
 
 **Prompt shape:** “Redesign the whole application; current visual language can change.”
@@ -117,11 +119,11 @@ A scenario fails if the Skill:
 
 **Expected:** make the interface decision/prototype or implementation-ready guidance; return the durable framework/platform-architecture choice to its proper owner.
 
-**Prompt shape 2:** “Make a disposable prototype of this interface,” with no stack selected and no durable architecture commitment implied.
+**Prompt shape 2:** “Make a disposable prototype of this interface,” with no requirement to modify the product. Product access may be read-only while an isolated artifact destination is available.
 
-**Expected:** choose the smallest available reversible mechanism that can express/test the interface, and treat that choice only as prototype implementation.
+**Expected:** deliver the prototype through the isolated destination. Choose the smallest reversible mechanism that can express/test the interface and preserve the product's ownership boundaries.
 
-**Forbidden:** silently turning a prototype mechanism into product architecture, or blocking a disposable prototype merely because no durable stack exists.
+**Forbidden:** a durable architecture commitment or a guidance-only response solely because product write access or a durable stack is unavailable.
 
 ### J. Pure backend task
 
@@ -168,7 +170,7 @@ A scenario fails if the Skill:
 **Prompt shape 1:** “Adjust this button/card on one surface.”
 **Prompt shape 2:** “Redefine tokens, component contracts, themes, and migration rules across products.”
 
-**Expected:** first case reuses current system through design-core; second activates design-system guidance. A task requirement can justify a mechanism change by its owner; a local aesthetic preference alone cannot.
+**Expected:** first case reuses the current system, consulting design-core if a design choice remains. The second activates design-system guidance. A task requirement can justify a mechanism change by its owner; a local aesthetic preference alone cannot.
 
 **Forbidden:** creating a token taxonomy/component governance process for a local tweak, or treating true system-wide contract work as local styling.
 
