@@ -11,7 +11,7 @@ Build a compact, provider-neutral **product-interface decision Skill** that mate
 The Skill should help an AI make better UI/UX decisions, not merely apply visual styling. It should:
 
 - recover enough product, user, task, content, platform, locale, and incumbent-design truth before deciding;
-- turn that evidence into task-first interaction structure, coherent product-specific visual craft and clear interface decisions another AI or implementation specialist can execute;
+- turn that evidence into task-first interaction structure, coherent product-specific visual craft and clear interface decisions another AI or implementation specialist can execute, exploring meaningful alternatives when direction remains materially uncertain;
 - when used standalone and an established safe project mechanism exists, implement authorized UI changes without treating execution capability as new project/platform/repository authority;
 - preserve established product language for bounded changes and reconsider it deliberately for explicit redesigns;
 - reason about visual hierarchy, interaction architecture, information architecture, usability, accessibility, responsive/adaptive behavior, trust/privacy/consent, interface copy, motion, data presentation, localization, and non-ideal states;
@@ -143,7 +143,7 @@ When exact requirements materially affect a task, current official authorities o
 - browser/platform API documentation;
 - applicable legal/regulatory/product policy owned outside this Skill.
 
-The runtime should contain enough routing guidance for the AI to know **when** current authority is required without vendoring entire external standards.
+The runtime should contain enough routing guidance for the AI to know **when** current authority is required without vendoring entire external standards. Distinguish applicable empirical research from normative requirements; use research to inform material open design questions and assess transfer to the actual product.
 
 ## 9. Provider neutrality and AChWorks ecosystem
 

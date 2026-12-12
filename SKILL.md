@@ -29,7 +29,7 @@ Resolve conflicts in this order:
 
 Preserve the accepted outcome through the closest compliant solution when constraints conflict. Surface only conflicts that materially change the result or require another owner. Existing expressive choices are not defects merely because they resemble a trend.
 
-When an exact accessibility, platform, browser, legal/policy or product-contract requirement changes the decision, retrieve the current primary authority for the actual target. Otherwise use durable local guidance. Unavailable retrieval limits claims of exact compliance; it does not prevent useful bounded work.
+When an exact accessibility, platform, browser, legal/policy or product-contract requirement changes the decision, retrieve the current primary authority for the actual target. Keep durable principles local; use empirical findings for material open design questions within their applicability, not as mandatory requirements. Unavailable retrieval limits claims of exact compliance or empirical support, not useful bounded work.
 
 ## 2. Read only guidance that changes the decision
 
@@ -42,7 +42,7 @@ Select sections that change the decision or evidence, early enough to influence 
 | Localization, multiple scripts, RTL/bidi or locale-sensitive numbers, dates, time zones, money, units and sorting | [internationalization.md](references/internationalization.md) |
 | Persian language/script or Iranian-local behavior | [persian-rtl.md](references/persian-rtl.md), alongside applicable general internationalization guidance; RTL alone does not imply Persian/Iran |
 | The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant target section |
-| Novel, complex or consequential interaction, a decision about the fidelity needed to test a prototype, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
+| Novel, complex or consequential interaction; material uncertainty about user behavior, cognition, learning, recovery, research/evidence or prototype/test fidelity | [human-factors.md](references/human-factors.md) |
 | Information structure, local versus destination navigation, search/filter/sort/facets, multi-step flows or composite widgets | [information-architecture.md](references/information-architecture.md) |
 | User-facing permission, consent, privacy, consequential choice or deceptive/obstructive behavior | [trust-agency.md](references/trust-agency.md) |
 | Reusable token/component contracts, themes, extension rules or system-wide migration | [design-systems.md](references/design-systems.md); local reuse alone does not require system architecture |

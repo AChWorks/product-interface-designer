@@ -103,7 +103,7 @@ Runtime guidance should tell the AI to consult current official documentation wh
 - legal/regulatory requirements;
 - another authoritative product/platform contract.
 
-Do not vendor entire standards merely to avoid current retrieval.
+Do not vendor entire standards merely to avoid current retrieval. Keep empirical design/research evidence distinct from mandatory authority; [human-factors.md](../references/human-factors.md) owns its task-sensitive selection and applicability.
 
 ## 10. Context-budget rules
 

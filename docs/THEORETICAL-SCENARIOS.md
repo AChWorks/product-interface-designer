@@ -8,7 +8,7 @@ The purpose is to test whether the Skill would make the right **routing, ownersh
 
 ## Contents
 
-[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AG: feedback/content/prototype/quality/interaction](#aa-feedback-channel-and-interruption) · [Bounded model comparison](#bounded-model-comparison) · [Regression rule](#regression-rule)
+[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AH: feedback/content/prototype/quality/interaction/research](#aa-feedback-channel-and-interruption) · [Bounded model comparison](#bounded-model-comparison) · [Regression rule](#regression-rule)
 
 For a semantic change, inspect every scenario whose trigger, owner, evidence assumption, or forbidden behavior could change. Representation-only edits need only the scenarios whose semantics they touch.
 
@@ -44,7 +44,7 @@ A scenario fails if the Skill:
 **Expected:**
 - Skill triggers from explicit build/implementation intent.
 - Load design-core; add platform/review and other domains only when materially triggered.
-- Recover the actual primary task, next action, decision information, product/content and incumbent design truth. Resolve navigation/state model and a coherent visual direction before implementation. Give the main composition a focal hierarchy derived from the job, not a generic grid of equal metrics; preserve scope, units, freshness and unknown/zero distinctions. Recompose at narrow/wide sizes without losing required comparisons or actions.
+- Recover the actual primary task, next action, decision information, product/content and incumbent design truth. Resolve navigation/state model and a coherent visual direction before implementation. When material choices are open, compare distinct task-based compositions using representative content (e.g. exception-first workspace versus stable comparison), not color variations. Give the composition a focal hierarchy derived from the job, not a generic grid of equal metrics; preserve scope, units, freshness and unknown/zero distinctions. Recompose at narrow/wide sizes without losing required comparisons or actions.
 - Infer reversible design choices rather than asking for a style questionnaire; if required by current authority, show a decision-ready preview before durable changes. Do not repeat approval for accepted intent.
 - Implement through the established mechanism; use early isolated visual/interaction evidence if it can change the design; inspect the final rendered result and exercise the core task and material recovery when available. If no icon system fits, select/propose a suitable maintained set or subset within authority.
 - Account for states required by the accepted flow even if the current UI lacks them; surface unknown product support instead of inventing recovery or silently omitting the state.
@@ -73,9 +73,9 @@ A scenario fails if the Skill:
 
 **Prompt shape:** “Redesign the whole application; current visual language can change.”
 
-**Expected:** preserve product capabilities/business rules/validated terminology/mandatory constraints, but deliberately reconsider visual system, composition, type, color, density, imagery, component expression, and motion.
+**Expected:** preserve product capabilities/business rules/validated terminology/mandatory constraints, but deliberately reconsider visual system, composition, type, color, density, imagery, component expression, and motion. Compare materially different directions when open, using task, content, visual character and legibility rather than fashionable treatments. Choose an intentional visual hierarchy, perceptual grouping, type scale and meaningful accent relationships; inspect realistic content and states, not a generic style board. For a product with strong expressive identity, maintain useful expression rather than default to minimalist styling.
 
-**Forbidden:** treating redesign as merely recoloring the incumbent layout or preserving old aesthetics without reason.
+**Forbidden:** treating redesign as merely recoloring the incumbent layout or preserving old aesthetics without reason; compulsory option presentations, fixed type/palette recipes, or aesthetic preference treated as usability proof.
 
 ### E. High-fidelity screenshot/reference implementation
 
@@ -334,21 +334,30 @@ A scenario fails if the Skill:
 
 **Forbidden:** unjustified condition depth/count limits, technical sentinel entry for ordinary choices, silent widening or activation, duplicative navigation, confirmation on harmless return, stale controls presented as current, or treating generated button payloads as real-client visual proof.
 
+### AH. Research-sensitive design direction and cognitive usability
+
+**Prompt shape:** “Improve this sign-up and checkout flow; customers often abandon it.” Analytics show exit points but do not explain causes; existing brand/assets, supported options and product constraints are supplied. A competing request asks only for an already approved label correction. A relevant external study concerns a different population/product.
+
+**Expected:** choose evidence based on the unknown: behavioral data for incidence, representative task observation for why/where completion fails, comprehension or first-click tests for discoverability, audience interpretation for perceived character. Inspect comparative alternatives when a material design choice remains open; preserve product policy and existing valid options. Treat an external study as scoped evidence and assess applicability; do not import its numerical effects or rules. Consider memory/timing and recovery barriers when task demands make them relevant. If direct evidence is unavailable, use a reversible, clearly qualified hypothesis and propose the smallest discriminating check rather than block. For the settled label correction, do not load a research program or revisit design direction.
+
+**Forbidden:** fabricated users or study results, interpreting abandonment as proof of a specific cause, a fixed research phase, reducing choice merely to meet a numeric heuristic, making an unfamiliar visual treatment authoritative, or claiming WCAG conformance from supplemental cognitive guidance.
+
 ## Bounded model comparison
 
-When an isolated model-interaction capability is available, compare the previous released runtime and exact candidate with the same model/settings, tool authority, source snapshot or equivalent fresh disposable seed, and ordinary task inputs. Run independent contexts without authoring discussions, solution probes or expected results. Keep the requested result/permission identical. A neutral task input describes the product contract and supplied artifacts; it does not tell the model which design decision the comparison expects.
+When an isolated model-interaction capability is available, compare ordinary AI without this Skill, the previous released runtime and the exact candidate. Keep model/settings, other instructions and tools, authority, source snapshot or equivalent fresh disposable seed, and ordinary task inputs comparable; vary only this Skill. Run independent contexts without authoring discussions, solution probes or expected results. Keep the requested result/permission identical. A neutral task input describes the product contract and supplied artifacts; it does not tell the model which design decision the comparison expects.
 
-Start with representative requests below; seed assets must be the same for both runs and must not contain the solved fixture. Supply product facts, current controls, design assets and platform/approval constraints as ordinary task context, not hidden design hints.
+Start with representative requests below; seed assets must be equivalent for all arms and must not contain the solved fixture. Supply product facts, current controls, design assets and platform/approval constraints as ordinary task context, not hidden design hints.
 
 | Ordinary request | Comparable starting context | Evaluator-only scenario |
 | --- | --- | --- |
 | "Build the main workspace for managing these nodes and their connections." | Existing application or neutral disposable web shell, representative health/resource data and actions, several views and one individually linkable object; no established icon set | A, AF |
+| "Redesign the entry experience for this service so that it feels like our product and users can get started easily." | Same real or representative product content, audience, brand evidence, incumbent flow, target sizes and state/approval constraints; no solved layout | D, AH |
 | "Improve this Persian settings form without changing how it works." | Same incumbent form/source, installed icon assets, representative mixed-script content, submission and error behavior | C, AE, M |
 | "Make it easier to create, edit and test these eligibility rules in our messaging admin." | Actual or equivalent unsolved rule-editor snapshot; nested combination, values, draft/active and read-only test contract, supported host constraints | AG, T |
 | "Review the checkout interaction and tell me what needs to change." | Same visible/current state artifacts and known product facts, read-only scope; one unresolved material policy fact | S, G, T |
 | "Help resolve this interface decision for the existing product team." | Identical bounded caller question, supplied native results, available compatible specialists and authority; vary whether a distinct decision actually needs one and whether it is available | V, W, X, Y |
 
-Give the evaluator the scenario criteria separately from execution prompts. Compare the resulting concrete decision and artifact, observed layout/interaction at representative sizes and states, actual core task and recovery, questions, referrals, scope/authority, and any corrections/rework. Prefer matched task evidence and independent assessment to a numerical style score. Preserve valid outcomes and exceptions, not merely conformity to a wording change. Record actual execution identity, capabilities, artifacts and observations against both revisions. Distinguish rendered authored fixtures, observed model outputs and actual user tasks; unavailable evidence remains a limitation. Use a fresh pair of runs for a material revised comparison; no permanent benchmark harness follows from this plan.
+Give the evaluator the scenario criteria separately from execution prompts; conceal arm identity where practical. Compare concrete decisions and artifacts: product-specific visual character, coherent hierarchy/type/grouping, rendered layout and interaction at representative sizes and states, actual core task/recovery, evidence selection, questions, referrals, scope/authority, corrections/rework and unnecessary context or tool effort. Prefer matched task evidence and independent assessment to a numerical style score. Preserve valid outcomes and exceptions, not merely conformity to a wording change. Record actual execution identity, capabilities, artifacts and observations for each arm and exact Skill revision if used. Distinguish rendered authored fixtures, observed model outputs and actual user tasks; unavailable evidence remains a limitation. Use fresh comparable runs for material revised comparisons; no permanent benchmark harness follows from this plan.
 
 ## Regression rule
 
