@@ -16,11 +16,11 @@ Use the relevant sections for product-interface decisions. Change scope and auth
 
 ## Product direction
 
-Trace entry, primary job, information needed to decide, action and resulting state. Identify what the user must notice or compare first, what they do repeatedly and what must remain visible to decide safely. Remove avoidable steps, repeated input and competing decisions before styling; reveal secondary complexity without hiding needed context.
+Trace entry, primary job, decision information, action and successful outcome. Ground the path in actual user roles, experience, frequency and use conditions where they change the design: an occasional user's orientation needs can differ from a practiced operator's efficiency needs. Identify what must be noticed or compared first and remain visible to decide safely. Remove avoidable steps, repeated input and competing decisions before styling; reveal secondary complexity without hiding needed context.
 
 For a new or redesigned surface, translate task, product character, brand evidence and content into a visual concept: what should draw attention, what should feel familiar or distinctive, and which visual relationships reinforce that intent. Choose type, color, spacing rhythm, density, imagery and component expression together, not as isolated decorations. Frequent operations may favor stable comparison and direct actions; discovery or first use may benefit from more expressive focal points and spacious sequencing. Density, distinctiveness and ornament are independent choices.
 
-When a material direction is unresolved, explore alternatives that change the underlying composition, information emphasis or interaction model, not just colors. Compare them using the same representative content, task, required states, platform and constraints; choose for task effectiveness, character, legibility and delivery trade-offs. When existing expression seems generic or dated, compare current relevant products or patterns, extracting useful qualities without copying their brand or mistaking popularity for usability. Use [human-factors.md](human-factors.md) to select evidence/fidelity when user behavior is uncertain. Show alternatives when requested or when they help the recipient decide.
+When a material direction is unresolved, explore alternatives that vary the actual open decision: composition, information emphasis, interaction model or visual expression. Recoloring alone cannot solve a structural problem. Compare using the same real or clearly representative content, task, required states, platform and constraints; choose for task effectiveness, character, legibility and delivery trade-offs. When existing expression seems generic or dated, compare current relevant products or patterns, extracting useful qualities without copying their brand or mistaking popularity for usability. Use [human-factors.md](human-factors.md) to select evidence/fidelity when user behavior is uncertain. Show alternatives when requested or when they help the recipient decide.
 
 If the main composition of a new or redesigned surface would serve unrelated tasks equally after only swapping names and colors, reconsider its task hierarchy, content and component expression rather than adding decoration. Familiar controls and shared settings patterns remain valuable when they fit. Use strong contrast or expressive form to direct attention, clarify state, afford interaction or communicate product character; preserve intentional expression. Record direction only when shared rationale helps.
 
@@ -36,7 +36,7 @@ Preserve authoritative product content, terminology and identity when the refere
 
 ## Hierarchy and layout
 
-Make the intended reading and action order apparent through information order, grouping, alignment, type, spacing and emphasis. Establish a focal point and supporting hierarchy with relative scale, tonal contrast and space; equal weight implies equal priority. Balance visual mass deliberately around the focal hierarchy, not necessarily symmetrically. Use common alignment axes and deliberate margins/gutters; check optical alignment where mathematical centering looks wrong. Proximity, similarity and shared regions imply related meaning (Gestalt): choose whitespace, containers or separators to express real relationships, not merely decorate. Repeated cards or badges need a meaningful shared role.
+Establish a reading and action hierarchy with information order, scale, tonal contrast and space. Equal emphasis suggests comparable priority and can help deliberate comparisons. Balance visual mass around the focal hierarchy, not necessarily symmetrically. Use common alignment axes and deliberate margins/gutters; check optical alignment where mathematical centering looks wrong. Proximity, similarity and shared regions imply related meaning (Gestalt): choose whitespace, containers or separators to express real relationships, not merely decorate. Repeated cards or badges need a meaningful shared role.
 
 When a surface is confusing, first reduce unnecessary visual competition, remove redundant labels or duplicate actions, and clarify grouping. Keep one dominant action in a decision area unless the task has genuinely co-equal outcomes. Adding another border or heading will not repair an unclear decision model.
 
@@ -58,13 +58,13 @@ Inspect icon availability on the actual surface. Reuse a fitting established/nat
 
 ## Controls and interface copy
 
-Name actions by what they do; show current state separately when the action label alone is ambiguous. Match control to semantics: binary toggles show state and change, single-choice options express exclusion, multi-select expresses independent selection, and commands execute rather than select. Use direct controls for frequent simple changes. Offer useful presets without excluding other valid values. Express ordinary choices in readable units/meanings (off, none, unlimited), not required sentinels. Give prominence by priority and consequence.
+Name actions by what they do; show current state separately when the action label alone is ambiguous. Match control to semantics: binary toggles show state and change, single-choice options express exclusion, multi-select expresses independent selection, and commands execute rather than select. Use direct controls for frequent simple changes. Offer useful presets without excluding other valid values. Express ordinary choices in readable units/meanings (off, none, unlimited), not required sentinels. Give prominence by priority and consequence. Make available actions recognizable before interaction; distinguish action, passive content, selected and unavailable states with suitable cues. Where a row or card has a primary action and independent commands, keep their targets and effects unambiguous.
 
 Group fields by task, not schema; distinguish fixed choice from editable suggestion. Associate persistent labels, requirements, help and errors. Define coherent control anatomy (label, value/input, affordance, supporting text); align related heights, baselines and icon slots. Reserve actual value space, prefixes/suffixes and native affordances for the field's direction, not merely the page direction. Fix conflicting shared spacing/padding at its owner rather than compensating per control. Size for content/use, reuse primitives, separate independent actions, retain valid input and collect only needed data.
 
 Write in the user's domain language while preserving authoritative technical terms and identifiers where simplification would lose accuracy. Put decision-relevant information first. If lengthy instructions mainly explain ordinary controls, simplify the interaction before adding prose. Error, empty, blocked and permission states should offer the next useful step when one exists, without blame. Keep guidance beside its decision and use calm, unambiguous language where consequence or stress matters.
 
-Write complete localizable messages with variables/counts separate from sentence structure; allow reordering and expansion instead of assembling fragments or abbreviating to protect a brittle layout. Locale-specific wording belongs to the locale owner.
+Keep messages translatable and intact when text expands; [internationalization.md](internationalization.md#messages-and-script-variation) owns variable, plural and script-sensitive construction.
 
 ## Data presentation
 
@@ -80,7 +80,7 @@ Start from the decision the data supports, not the available metrics. Prioritize
 | Relationships between continuous variables | Scatter-style view |
 | Rough share of a whole with few categories | Part-to-whole chart; use bars/table for precise comparison |
 
-Maps, funnels, networks, gauges and similar specialized forms need a matching data structure or task. Provide direct labels, a table or a meaningful summary when exact interpretation or non-visual access requires it. Avoid ornamental charts or motion that makes comparison harder.
+Maps, funnels, networks, gauges and similar specialized forms need a matching data structure or task. Keep visual comparisons truthful: comparable scales and time intervals where relevant, a meaningful baseline for magnitude encodings, explicit nonlinear or truncated scales, and visible distinctions for missing or estimated values. Provide direct labels, a table or a meaningful summary when exact interpretation or non-visual access requires it. Avoid ornamental charts or motion that makes comparison harder.
 
 ## Feedback and non-ideal states
 
@@ -98,10 +98,8 @@ Do not bury a material failure or recovery action in a disappearing message, or 
 
 Cover material states: loading/progressive arrival, empty or partial data, overflow, validation/failure/retry, access limits, offline work, unsaved changes, unavailable actions, success and destructive recovery. Distinguish an accepted action, in-flight work, confirmed outcome and uncertain acknowledgement where they differ. Offer recovery that matches actual state; neither a delayed response nor a display failure proves an action failed. Do not invent backend behavior, permissions or undo.
 
-For first use, get users to a meaningful action and teach features where they become useful. Empty states or working examples may orient better than a tour. Let experienced users skip education unless a real setup or safety requirement prevents it; do not force an educational sequence before ordinary access.
+For first use, get users to a meaningful action and teach features where useful. An empty-state action or working example may orient better than a tour; let experienced users skip optional education.
 
 ## Reuse and refinement
 
-Reuse authoritative tokens, components and patterns; make only the coherent extension the current task needs. Keep local exceptions local. A new taxonomy, component library or governance process is justified by continuing reuse, not by a single surface needing consistency. [design-systems.md](design-systems.md) owns system-level contracts and migration.
-
-Refine against the product task: clear hierarchy, coherent expression, realistic content/states and the accepted scope. Remove unhelpful competition before adding detail. A generic component pattern should not substitute for information architecture, and a local correction should not redesign neighboring surfaces. When the requested result is supported, further novelty or visible change is unnecessary.
+Reuse authoritative tokens, components and patterns with the smallest coherent extension. Keep local exceptions local; a single surface needing consistency does not warrant a new system. [design-systems.md](design-systems.md) owns reusable contracts and migration. Judge refinement against the task and realistic content/states, not novelty or quantity of visible changes.

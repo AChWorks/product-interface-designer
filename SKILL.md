@@ -9,12 +9,12 @@ Deliver a coherent, usable interface, not a collection of technically working co
 
 ## 1. Resolve the interface decision
 
-Recover decision-changing scope, user task/content, product/design truth, platform/locale, fidelity and evidence. Discover available facts first; ask only for unrecoverable material facts or decisions. Infer reversible design details, not product behavior, business policy, durable brand identity or architecture.
+Recover decision-changing scope, users/tasks and usage context, content, product/design truth, platform/locale, fidelity and evidence. Discover available facts first; ask only for unrecoverable material facts or decisions. Infer reversible design details, not product behavior, business policy, durable brand identity or architecture.
 
 | Work at hand | Decision path |
 | --- | --- |
 | Specific settled design or behavior | Work from accepted intent and affected source; preserve unaffected design and verify the result; load further guidance only for a material gap |
-| New surface, redesign or bounded change with unresolved design | Resolve the material task, interaction/state and visual choices before committing layout or implementation; recover incumbent design even for new surfaces, and keep local decisions local |
+| New surface, redesign or bounded change with unresolved design | Resolve the material task, interaction/state and visual choices before committing layout or implementation; recover existing product patterns where relevant, and keep local decisions local |
 | Review or consultation | Diagnose the material difficulty or decision from evidence; return the bounded judgment unless separately authorized to implement |
 
 Resolve conflicts in this order:
@@ -33,12 +33,12 @@ When an exact accessibility, platform, browser, legal/policy or product-contract
 
 ## 2. Read only guidance that changes the decision
 
-Select sections that change the decision or evidence, early enough to influence the design. Resolve uncertain task structure/state before choosing its controls and layout. Reuse applicable guidance already in context; cross-links identify owners, not mandatory reads.
+Select sections that change the decision or evidence, early enough to influence the design. Reuse applicable guidance already in context; cross-links identify owners, not mandatory reads.
 
 | Decision needed | Canonical reference |
 | --- | --- |
 | Unresolved task/visual direction, reference fidelity, layout, icons, controls/copy/data, states or local reuse | [design-core.md](references/design-core.md) |
-| Material accessibility, motion or interface-performance choices; review/refinement or verification of material work | [review.md](references/review.md), relevant design/evidence sections |
+| Material accessibility, motion or interface-performance choices; interface critique, refinement or verification of material work | [review.md](references/review.md), relevant sections |
 | Localization, multiple scripts, RTL/bidi or locale-sensitive numbers, dates, time zones, money, units and sorting | [internationalization.md](references/internationalization.md) |
 | Persian language/script or Iranian-local behavior | [persian-rtl.md](references/persian-rtl.md), alongside applicable general internationalization guidance; RTL alone does not imply Persian/Iran |
 | The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant target section |

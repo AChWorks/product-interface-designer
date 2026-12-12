@@ -24,7 +24,7 @@ Judge against the accepted outcome, product/design truth, actual platform/locale
 | Source, styles, structure, state logic and fixtures | Implementation facts and likely failure points |
 | Running UI, screenshots and exercised interactions | Observed layout or behavior at those states and sizes |
 | Measurement, accessibility tools and actual assistive/input exercise | Findings within the method and coverage used |
-| Actual user/task evidence | Usability observations within the tested users, tasks and context |
+| Actual user/task evidence | Usability observations within the tested users, tasks and context; broader claims need appropriate evidence |
 
 Source cannot prove rendered typography/overflow; screenshots cannot prove unseen behavior; automated accessibility checks and working renders cannot establish full accessibility or usability. [human-factors.md](human-factors.md) owns deeper task evidence.
 
@@ -36,7 +36,7 @@ Static inspection can reveal unreachable conditional states, inappropriate seman
 
 In the running result, exercise the task from entry to outcome and material recovery, not isolated controls alone. Select acceptance-relevant concerns:
 
-- **Hierarchy and craft:** inspect the whole composition before details. Trace where attention goes, what is grouped, what can be scanned and what competes with the primary information/action. Compare with accepted direction, relevant alternatives or neighboring surfaces; identify specific mismatches in focal hierarchy, balance, spacing/alignment, density, color roles or component expression. A reduced view can reveal competing visual anchors; judge readability and optical detail at actual use size. Distinguish visual coherence and character from actual task performance.
+- **Hierarchy and craft:** inspect the whole composition before details. Trace where attention goes, what is grouped, what can be scanned and what competes with the primary information/action. Compare with accepted direction, relevant alternatives or neighboring surfaces; identify specific mismatches in focal hierarchy, balance, spacing/alignment, density, color roles or component expression. A reduced view can reveal competing visual anchors; judge readability and optical detail at actual use size. Treat perceived attention paths as design hypotheses unless observed with users.
 - **Controls and typography:** inspect actual fonts/weights, reading measure, line spacing and baseline relationships, mixed scripts, readable associated labels/help/errors; inspect field/icon/text clearance, centering, direction, native affordances and focus/selection/status in supported themes. Measure suspected geometry failures rather than inferring from source.
 - **Layout and reflow:** representative long/localized content, text scaling and narrow/wide compositions preserve information and operation; inspect affected scrolling, overlays, crop and sticky/fixed content.
 - **Navigation and continuity:** exercise relevant local switches, destinations, direct entry and Back/Forward. Observe URL/history, document/region updates, necessary requests/freshness, focus/scroll and draft continuity, not just menu appearance.
@@ -50,9 +50,9 @@ Use the applicable accessibility model and current authority for exact requireme
 
 Exercise required actions with the actual keyboard, touch or assistive paths available. Essential information must not depend on hover alone. Gesture/drag-only operations need an alternative unless the gesture is genuinely essential. Dialogs, sheets and overlays must handle focus entry, containment and restoration appropriately for their platform without trapping users behind visual layers.
 
-For materially demanding or unfamiliar paths, inspect whether next actions, orientation and earlier input remain available during interruption or error; exercise relevant recovery. Use [human-factors.md](human-factors.md) for cognitive usability and user evidence; an expert walkthrough does not establish user comprehension.
+For materially demanding or unfamiliar paths, inspect whether next actions, orientation and earlier input remain available during interruption or error; exercise relevant recovery. Use [human-factors.md](human-factors.md) for cognitive usability and user evidence.
 
-Check the interaction states that exist on the target: focus, hover, pressed, selected, unavailable, in-flight, success, failure and recovery. Look for dead clickable areas, changed action meaning during loading, or disabled actions whose material reason/recovery cannot be found. Do not infer these behaviors from appearance alone.
+Check the interaction states that exist on the target: focus, hover, pressed, selected, unavailable, in-flight, success, failure and recovery. Look for misleading action cues, dead clickable areas, conflicting nested targets, changed action meaning during loading or disabled actions whose material reason/recovery cannot be found. Do not infer these behaviors from appearance alone.
 
 ## Motion, loading and performance
 

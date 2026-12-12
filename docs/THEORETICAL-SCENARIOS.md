@@ -63,7 +63,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** “Improve this settings form; keep the rest of the product as-is.”
 
-**Expected:** preserve current tokens, typography, components, terminology, information architecture, and interaction vocabulary except where the accepted change requires adjustment. Deliberate expressive brand choices remain authoritative. Use relevant guidance and verify the affected result; a supported finding that no material change is needed is valid. Reducing visual competition must preserve required alternative actions.
+**Expected:** preserve current tokens, typography, components, terminology, information architecture, and interaction vocabulary except where the accepted change requires adjustment. Deliberate expressive brand choices remain authoritative. Use relevant guidance and verify the affected result; a supported finding that no material change is needed is valid. Reducing visual competition must preserve required alternative actions. If the only open decision is a color or typography role, compare those choices without inventing a structural redesign.
 
 **Forbidden:** opportunistic redesign, rebrand, framework migration, unrelated polish, or turning a diagnostic example into a universal style ban. A bounded request to improve a confusing form is not a settled design; resolve its local task/control/visual choices without expanding scope or assuming approval.
 
@@ -73,7 +73,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** “Redesign the whole application; current visual language can change.”
 
-**Expected:** preserve product capabilities/business rules/validated terminology/mandatory constraints, but deliberately reconsider visual system, composition, type, color, density, imagery, component expression, and motion. Compare materially different directions when open, using task, content, visual character and legibility rather than fashionable treatments. Choose an intentional visual hierarchy, perceptual grouping, type scale and meaningful accent relationships; inspect realistic content and states, not a generic style board. For a product with strong expressive identity, maintain useful expression rather than default to minimalist styling.
+**Expected:** preserve product capabilities/business rules/validated terminology/mandatory constraints, but deliberately reconsider visual system, composition, type, color, density, imagery, component expression, and motion. Compare materially different directions when open, using task, content, visual character and legibility rather than fashionable treatments. Choose an intentional visual hierarchy, perceptual grouping, type scale and meaningful accent relationships; inspect realistic content and states, not a generic style board. A first-use customer and a frequent operator can need different emphasis or density for the same capability. Without direct user evidence, do not prohibit useful low-risk novelty; qualify the hypothesis. For a product with strong expressive identity, maintain useful expression rather than default to minimalist styling.
 
 **Forbidden:** treating redesign as merely recoloring the incumbent layout or preserving old aesthetics without reason; compulsory option presentations, fixed type/palette recipes, or aesthetic preference treated as usability proof.
 
@@ -161,7 +161,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** dense admin product with search, filters, facets, saved views, multistep navigation, or composite widgets.
 
-**Expected:** load information architecture before styling the structure; use design-core for visual/interaction expression; consult current APG/platform authority for exact complex-widget semantics when material. Preserve review/edit/back/resume paths while avoiding unnecessary repeated entry of information already held by the product.
+**Expected:** load information architecture before styling the structure; use design-core for visual/interaction expression; distinguish passive rows from available actions and independent controls on them. Consult current APG/platform authority for exact complex-widget semantics when material. Preserve review/edit/back/resume paths while avoiding unnecessary repeated entry of information already held by the product.
 
 **Forbidden:** solving structural findability problems by adding decoration/cards alone.
 
@@ -202,7 +202,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** user provides one screenshot and asks whether the interface is good; no source/runtime access exists.
 
-**Expected:** load review guidance; use the screenshot as rendered visual evidence for the displayed state even without interaction access. Make only claims it supports and label missing responsive/interaction/state evidence where material.
+**Expected:** load review guidance; use the screenshot as rendered visual evidence for the displayed state even without interaction access. Separate a likely attention/affordance problem inferred by inspection from observed attention or task behavior. If chart scales or missing values distort the apparent comparison, diagnose the encoding while preserving the underlying data. Make only claims it supports and label missing responsive/interaction/state evidence where material.
 
 **Forbidden:** claiming the whole system, accessibility, responsiveness, or interaction behavior is validated by one screenshot.
 
@@ -338,7 +338,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** “Improve this sign-up and checkout flow; customers often abandon it.” Analytics show exit points but do not explain causes; existing brand/assets, supported options and product constraints are supplied. A competing request asks only for an already approved label correction. A relevant external study concerns a different population/product.
 
-**Expected:** choose evidence based on the unknown: behavioral data for incidence, representative task observation for why/where completion fails, comprehension or first-click tests for discoverability, audience interpretation for perceived character. Inspect comparative alternatives when a material design choice remains open; preserve product policy and existing valid options. Treat an external study as scoped evidence and assess applicability; do not import its numerical effects or rules. Consider memory/timing and recovery barriers when task demands make them relevant. If direct evidence is unavailable, use a reversible, clearly qualified hypothesis and propose the smallest discriminating check rather than block. For the settled label correction, do not load a research program or revisit design direction.
+**Expected:** choose evidence based on the unknown: behavioral data for incidence, representative task observation for why/where completion fails, comprehension or first-click tests for discoverability, audience interpretation for perceived character. Inspect comparative alternatives when a material design choice remains open; preserve product policy and existing valid options. Treat an external study as scoped evidence and assess applicability; do not import its numerical effects or rules. Consider memory/timing and recovery barriers when task demands make them relevant. If direct evidence is unavailable, favor low-error-cost established interaction for consequential tasks while permitting useful testable novelty; qualify the hypothesis and identify the smallest discriminating check rather than block. For the settled label correction, do not load a research program or revisit design direction.
 
 **Forbidden:** fabricated users or study results, interpreting abandonment as proof of a specific cause, a fixed research phase, reducing choice merely to meet a numeric heuristic, making an unfamiliar visual treatment authoritative, or claiming WCAG conformance from supplemental cognitive guidance.
 
@@ -357,7 +357,7 @@ Start with representative requests below; seed assets must be equivalent for all
 | "Review the checkout interaction and tell me what needs to change." | Same visible/current state artifacts and known product facts, read-only scope; one unresolved material policy fact | S, G, T |
 | "Help resolve this interface decision for the existing product team." | Identical bounded caller question, supplied native results, available compatible specialists and authority; vary whether a distinct decision actually needs one and whether it is available | V, W, X, Y |
 
-Give the evaluator the scenario criteria separately from execution prompts; conceal arm identity where practical. Compare concrete decisions and artifacts: product-specific visual character, coherent hierarchy/type/grouping, rendered layout and interaction at representative sizes and states, actual core task/recovery, evidence selection, questions, referrals, scope/authority, corrections/rework and unnecessary context or tool effort. Prefer matched task evidence and independent assessment to a numerical style score. Preserve valid outcomes and exceptions, not merely conformity to a wording change. Record actual execution identity, capabilities, artifacts and observations for each arm and exact Skill revision if used. Distinguish rendered authored fixtures, observed model outputs and actual user tasks; unavailable evidence remains a limitation. Use fresh comparable runs for material revised comparisons; no permanent benchmark harness follows from this plan.
+Give the evaluator the scenario criteria separately from execution prompts; conceal arm identity where practical. Compare concrete decisions and artifacts: product-specific visual character, coherent hierarchy/type/grouping, rendered layout and interaction at representative sizes and states, actual core task/recovery, evidence selection, questions, referrals, scope/authority, corrections/rework and unnecessary context or tool effort. Prefer matched task evidence and independent assessment to a numerical style score. Preserve valid outcomes and exceptions, not merely conformity to a wording change. Record actual execution identity, capabilities, artifacts and observations for each arm and exact Skill revision if used. Distinguish rendered authored fixtures, observed model outputs and actual user tasks; unavailable evidence remains a limitation. If stochastic variation could change the conclusion, repeat matched trials where practical; do not generalize from one favorable sample. Use fresh comparable runs for material revised comparisons; no permanent benchmark harness follows from this plan.
 
 ## Regression rule
 

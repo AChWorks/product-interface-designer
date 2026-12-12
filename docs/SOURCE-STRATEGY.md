@@ -1,8 +1,8 @@
 # Source Synthesis and Provenance Strategy
 
-Status: **LOCKED FOR v0.1**
+Status: **AUTHORITATIVE PROVENANCE**
 
-Audit snapshot: 2026-10-02
+Initial audit snapshot: 2026-10-02; subsequent conceptual audits below.
 
 This file records the source corpus, provenance, licensing evidence, and synthesis rules used to create Product Interface Designer. It is **not** a second behavioral rulebook and does not define the runtime file structure.
 
@@ -141,7 +141,7 @@ Additional conceptual audit: 2026-12-12. These sources inform the existing canon
 | [ISO 9241-210:2019 public abstract and status](https://www.iso.org/standard/77520.html) (confirmed 2025) | Human-centred lifecycle context; full paywalled standard not examined, no clause or conformity claim. |
 | [Apple HIG layout](https://developer.apple.com/design/human-interface-guidelines/layout) and [typography](https://developer.apple.com/design/human-interface-guidelines/typography) | Perceptual hierarchy, adaptive layout and actual text legibility; platform-specific requirements remain with current platform authority. |
 | [Google, expressive design research](https://design.google/library/expressive-material-design-google-research) | Purposeful visual expression can influence attention and perceived character; transfer depends on task/users, not a Material style requirement or universal effect size. |
-| [Introduction to Human-Computer Interaction, Motor control](https://academic.oup.com/book/60808/chapter/528999086) (2025) | Pointing difficulty depends on target width/distance and the actual input/task; avoid universal numerical formulas or fixed geometry. |
+| [I. S. MacKenzie, Fitts' law as a research and design tool in human-computer interaction](https://www.yorku.ca/mack/hci1992.html) (1992) | Foundational HCI research: aimed movement depends on target width/distance, approach and actual task/input; avoid universal numerical formulas or fixed geometry. |
 | [W3C, cognitive and learning accessibility guidance](https://www.w3.org/TR/coga-usable/) | Reduce avoidable cognitive barriers, support orientation and recovery; supplemental guidance, distinct from normative WCAG conformance. |
 | [Baymard, checkout UX research](https://baymard.com/research-articles/current-state-of-checkout-ux) (updated 2026) | Example of task-specific empirical evidence for form/checkout friction; applicability must be evaluated, not substituted for local business rules or actual local task evidence. |
 

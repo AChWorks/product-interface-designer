@@ -18,9 +18,7 @@ Keep established terminology and a consistent product-appropriate register, with
 
 ## Mixed-direction content
 
-Keep surrounding Persian text RTL while isolating intrinsic LTR runs with the platform's bidi mechanism. Relevant content includes URLs, email, paths, commands, code, IDs, versions, Latin names and phone/account/card/IBAN/OTP sequences. Translating or reversing an identifier can change its meaning.
-
-Check punctuation, parentheses, slashes, hyphens, cursor/selection and copy/paste around Persian/Latin runs. Repair the token's direction instead of switching an entire sentence or form to LTR. Directional navigation follows the actual interaction, not blanket mirroring. Use current platform/Unicode/W3C authority when exact bidi behavior is needed.
+Apply the [general bidi rules](internationalization.md#direction-and-bidirectional-text) within Persian surroundings. In particular, keep Latin technical names, paths/versions and phone/card/Sheba/OTP sequences coherent with adjacent Persian punctuation and labels. Repair the token's direction instead of switching an entire sentence or form to LTR; preserve exact identifier values.
 
 ## Digits, calendar and currency
 
