@@ -4,7 +4,7 @@ Use the section for the actual target, established by the request or product/rep
 
 ## Contents
 
-[Shared intent](#shared-product-intent) · [Web](#web) · [Mobile/native](#mobile--native) · [Desktop](#desktop)
+[Shared intent](#shared-product-intent) · [Web](#web) · [Mobile/native](#mobile--native) · [Desktop](#desktop) · [Messaging](#messaging-interfaces)
 
 ## Shared product intent
 
@@ -43,4 +43,12 @@ Use windows, keyboard, pointer precision and dense workflows where they help the
 
 Handle resize, useful panel/content limits, state restoration, display scaling and multiple monitors where supported. Shortcuts, command palettes, multi-select and context actions need discoverability and must respect system commands. Drag/drop, selection ranges and resize handles can use pointer precision without hiding essential meaning in hover.
 
-Use native menus/dialogs/chrome when the framework and product call for them. Product-specific shell chrome is valid when window controls, focus, modality and system shortcuts still behave correctly.
+Use native menus/dialogs/chrome when appropriate. Custom chrome must preserve window controls, focus, modality and system shortcuts.
+
+## Messaging interfaces
+
+Use actual host/client affordances (e.g. Telegram), not web assumptions. Separate information from actions; group concise labeled buttons for real client width and mixed scripts, moving lengthy facts to body/details without losing essential values.
+
+Keep the current actionable message identifiable. Choose edit, replacement or new message by conversation order, capability and reliable delivery; avoid duplicate prompts and obsolete controls while preserving history, receipts and work. Acknowledge input promptly through supported host affordances when the result takes time. Reconcile outdated actions against current state and distinguish historical results from live controls; never imply unobserved edit, send or commit.
+
+Exercise the message/input/action journey in supported clients when available. Payload or simulated rendering cannot prove client layout. Retrieve exact host capabilities/limits when material.

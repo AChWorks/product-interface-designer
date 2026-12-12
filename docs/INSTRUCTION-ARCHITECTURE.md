@@ -70,40 +70,11 @@ Keep the ordered runtime precedence in `SKILL.md`. It must prevent an aesthetic/
 
 ## 6. Specialist composition model
 
-Product Interface Designer is a **consulted specialist**, not a nested project Master.
+Use [the canonical runtime composition contract](../references/composition.md) for decision ownership, native packet, selection/transfer, reuse and re-entry. Do not repeat the caller matrix, packet schema or role-specific workflows here. Preserve standalone use and compatible new/replacement specialists; return unresolved questions to their natural owner without recursive referrals.
 
-### Generic composed flow
+## 7. Decision leverage
 
-Consult Product Interface Designer for a materially unresolved interface decision or requested review, then return the bounded result and control. The caller continues its workflow through the existing implementation owner when execution is applicable. Follow the runtime [reuse and re-entry contract](../references/composition.md#reuse-and-re-entry); another implementation step does not by itself require consultation.
-
-The caller remains authoritative for its own workflow. Project/platform/implementation owners retain their existing authorities; composition does not create a nested Master or transfer repository/integration/release ownership.
-
-### Interface decision packet
-
-The runtime [interface-decision packet](../references/composition.md#interface-decision-packet) owns the six information fields and their semantics. Return only the information the caller needs, including evidence actually used and material limitations; do not maintain a second field definition here.
-
-These are information needs, not mandatory headings or a requirement to repeat known facts or empty fields. Do not return a second project plan, repository workflow, release plan, or implementation mechanism owned by another Skill.
-
-## 7. Composition with AChWorks Skills
-
-| Active Skill | Product Interface Designer owns | Other Skill retains |
-|---|---|---|
-| GitHub Project Orchestrator | material UI/UX decision, design constraints, interface review | outcome/scope, repository/task coordination, implementation strategy ownership, integration, CI, release, continuity |
-| WP Native Builder | user-facing hierarchy, interaction, visual/UX/accessibility/locale intent | WordPress/Gutenberg/theme/plugin/WooCommerce owner/mechanism, serialization/lifecycle safety, publication |
-| ACh Idea Advisor | interface implications after product outcome is sufficiently defined | whether/why to build, product outcome, product capability reuse, product-local/Foundation/project placement, evidence-backed idea maturation |
-
-### Escalation back to the caller
-
-Return control instead of guessing when the unresolved choice materially changes:
-
-- product/business behavior rather than interface expression;
-- project/repository scope or priority;
-- platform architecture/mechanism ownership;
-- security/privacy/data policy outside user-facing presentation;
-- legal/compliance policy;
-- another owner's durable contract.
-
-Ordinary reversible interface decisions remain inside Product Interface Designer.
+Keep the control plane focused on distinguishing settled work, materially open design decisions and bounded review/consultation. Resolve user task and interaction structure before visual treatment for new/materially changed surfaces. Prefer a small decision rule or concrete failure/correction example over general stylistic prescriptions. For material work, retain the distinction between choosing intent and inspecting the rendered task, including recovery. A compact reference should change choices, not make an agent narrate more steps.
 
 ## 8. Evidence discipline
 
@@ -132,7 +103,7 @@ Runtime guidance should tell the AI to consult current official documentation wh
 - legal/regulatory requirements;
 - another authoritative product/platform contract.
 
-Do not vendor entire standards merely to avoid current retrieval.
+Do not vendor entire standards merely to avoid current retrieval. Keep empirical design/research evidence distinct from mandatory authority; [human-factors.md](../references/human-factors.md) owns its task-sensitive selection and applicability.
 
 ## 10. Context-budget rules
 
@@ -161,4 +132,4 @@ Before integrating a Skill-content change, ask:
 9. Does it need current external authority instead of frozen local detail?
 10. Can any existing instruction be removed or simplified because of this change?
 
-For semantic changes, trace the materially affected cases in [THEORETICAL-SCENARIOS.md](THEORETICAL-SCENARIOS.md), including adjacent routing, ownership, questioning, evidence or composition effects. Use a few short probes only when they resolve a remaining ambiguity; no behavioral multi-model/harness program is required. Record the exact reviewed change and evidence in its PR. Theoretical coherence and text reduction do not establish measured model performance or UI quality.
+For semantic changes, trace affected [scenarios](THEORETICAL-SCENARIOS.md), including adjacent routing, ownership, questioning and evidence. Where feasible, compare representative ordinary prompts under the old and new instructions with actual isolated model interactions; assess resulting decisions and rendered/task evidence when relevant. Do not equate authored fixtures, theoretical coherence or text reduction with measured model performance. Record candidate-bound evidence and material gaps in the PR; add no permanent harness without a concrete need.

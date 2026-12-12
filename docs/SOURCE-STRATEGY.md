@@ -1,8 +1,8 @@
 # Source Synthesis and Provenance Strategy
 
-Status: **LOCKED FOR v0.1**
+Status: **AUTHORITATIVE PROVENANCE**
 
-Audit snapshot: 2026-10-02
+Initial audit snapshot: 2026-10-02; subsequent conceptual audits below.
 
 This file records the source corpus, provenance, licensing evidence, and synthesis rules used to create Product Interface Designer. It is **not** a second behavioral rulebook and does not define the runtime file structure.
 
@@ -128,3 +128,21 @@ On 2026-10-31, reviewed `heydamir/unslop@4652254daff586ff4739849395a127b56f7f8cc
 The useful input is the connection between an observable interface problem, a concrete correction and evidence of the result. Product-derived direction, preservation of good existing design and product-specificity checks already had local owners; refine them rather than add parallel rules.
 
 Do not import its fixed visual prescriptions, pass order, required output/approval pauses, render limit, scripts or video workflow. The local revision is original synthesis within the existing canonical owners. No upstream text, code or images are retained, and the direct-import policy above continues to govern any future adaptation.
+
+## Professional design and research depth
+
+Additional conceptual audit: 2026-12-12. These sources inform the existing canonical runtime decisions, rather than adding a new research workflow, normative standard or source catalog.
+
+| Source reviewed | Decision contribution and boundary |
+| --- | --- |
+| [Design Council, Framework for Innovation](https://www.designcouncil.org.uk/resources/framework-for-innovation/) | Explore materially different solutions to the defined problem and compare at useful fidelity; not a mandatory four-phase process. |
+| [NN/g, visual design principles](https://www.nngroup.com/articles/principles-visual-design/) (reviewed 2026) | Apply scale, hierarchy, balance, contrast and perceptual grouping to meaningful relationships; no fixed palette, type-size count or universal composition. |
+| [NN/g, research-method selection](https://www.nngroup.com/articles/which-ux-research-methods/) (reviewed 2026) | Select behavioral, attitudinal, qualitative or quantitative evidence according to the question and context; not a prescribed research program or exhaustive method list. |
+| [ISO 9241-210:2019 public abstract and status](https://www.iso.org/standard/77520.html) (confirmed 2025) | Human-centred lifecycle context; full paywalled standard not examined, no clause or conformity claim. |
+| [Apple HIG layout](https://developer.apple.com/design/human-interface-guidelines/layout) and [typography](https://developer.apple.com/design/human-interface-guidelines/typography) | Perceptual hierarchy, adaptive layout and actual text legibility; platform-specific requirements remain with current platform authority. |
+| [Google, expressive design research](https://design.google/library/expressive-material-design-google-research) | Purposeful visual expression can influence attention and perceived character; transfer depends on task/users, not a Material style requirement or universal effect size. |
+| [I. S. MacKenzie, Fitts' law as a research and design tool in human-computer interaction](https://www.yorku.ca/mack/hci1992.html) (1992) | Foundational HCI research: aimed movement depends on target width/distance, approach and actual task/input; avoid universal numerical formulas or fixed geometry. |
+| [W3C, cognitive and learning accessibility guidance](https://www.w3.org/TR/coga-usable/) | Reduce avoidable cognitive barriers, support orientation and recovery; supplemental guidance, distinct from normative WCAG conformance. |
+| [Baymard, checkout UX research](https://baymard.com/research-articles/current-state-of-checkout-ux) (updated 2026) | Example of task-specific empirical evidence for form/checkout friction; applicability must be evaluated, not substituted for local business rules or actual local task evidence. |
+
+Original synthesis stays in [design-core](../references/design-core.md), [human-factors](../references/human-factors.md) and [review](../references/review.md) according to decision ownership. Exact current requirements and materially relevant empirical findings are retrieved when needed; no upstream text, benchmark, media, font, template or proprietary dataset is imported. Research currency is not measured by the number of recent sources.

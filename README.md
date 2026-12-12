@@ -1,8 +1,8 @@
 # Product Interface Designer
 
-A reusable, provider-neutral AI Skill for designing, building, prototyping, reviewing, and refining user-facing product interfaces across web, mobile, and desktop.
+A reusable, provider-neutral AI Skill for designing, building, prototyping, reviewing, and refining user-facing product interfaces across web, mobile, desktop and messaging interfaces.
 
-Product Interface Designer helps an AI make product-grounded interface decisions across visual design, UX, interaction, responsive/adaptive behavior, accessibility, design systems, motion, interface copy, localization, Persian/RTL, and interface-quality review. When implementation is requested and write capability exists, it can also make authorized UI changes while preserving the ownership boundaries of the surrounding project or platform.
+Product Interface Designer helps an AI resolve the user's task and interaction structure, choose a coherent product-specific visual direction, and verify the actual experience rather than deliver a technically working but unrefined interface. It can implement authorized UI changes through established mechanisms and support responsive/adaptive behavior, accessibility, design systems, motion, copy, localization and Persian/RTL.
 
 ## When to use it
 
@@ -73,18 +73,9 @@ Version-sensitive platform or standards behavior is not frozen into the Skill wh
 
 ## Composition with other Skills
 
-Product Interface Designer owns **user-facing interface intent and quality**, not the entire project.
+Product Interface Designer owns user-facing interface intent and quality. It can work independently or provide a bounded judgment to a compatible project, platform, product/advisory or other specialist owner. Use existing results and return control directly; repository, platform, product and release responsibilities stay with their owners.
 
-| Concern | Primary owner |
-| --- | --- |
-| Interface design, interaction, hierarchy, responsive/adaptive intent, accessibility UX, interface copy, locale presentation, interface review | Product Interface Designer |
-| Project scope, repository work, CI, integration, release, deployment, continuity | GitHub Project Orchestrator |
-| WordPress mechanisms, Gutenberg/theme/plugin/WooCommerce lifecycle, publication | WP Native Builder |
-| Product/idea framing, value, evidence, alternatives, product capability reuse, product-local/Foundation/project placement | Idea Advisor |
-
-When these Skills compose, Product Interface Designer returns the interface decision and implementation latitude, then control returns to the project/platform/advisory owner. It does not create a nested project manager or take over repository/release authority.
-
-These integrations are composition boundaries, not mandatory runtime dependencies.
+See the [native composition contract](references/composition.md) for ownership, the interface-decision packet, selection/transfer and reuse. Composition is not a mandatory runtime dependency.
 
 ## Design model
 

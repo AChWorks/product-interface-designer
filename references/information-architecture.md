@@ -8,15 +8,21 @@ This reference owns interface structure, wayfinding and complex interaction-patt
 
 ## Information structure
 
-Resolve the user's objects, tasks and relationships before choosing tabs, sidebars, cards or menus. Distinguish hierarchy from peers, stable global destinations from local/contextual ones, and utility/account/help from the task structure.
+Resolve user objects, tasks and relationships before choosing navigation. Distinguish hierarchy from peers, global destinations from local views and utility/account/help from task structure. Give concepts stable homes/domain labels; cross-links need not create conflicting taxonomies. Backend boundaries are not navigation.
 
-Give important concepts a stable home and predictable domain labels. Cross-links can provide alternative paths without contradictory taxonomies. Backend service boundaries do not become navigation merely because they exist.
+| User intent | Interaction model |
+| --- | --- |
+| Switch modes or views of the same task/resource | Local controls, preserve draft/selection/context; no full reload or avoidable request with current data, no URL/history mutation for transient state |
+| Open a meaningful independent destination or share/resume a specific state | Addressable state with direct entry, refresh and Back/Forward as applicable; update only needed regions when safely supported |
+| Refresh stale/missing data or cross a real lifecycle/authority boundary | Fetch or navigate as needed; preserve usable context and native semantics, freshness, errors and recovery |
+
+A tab or menu's appearance does not decide its addressability. Reselecting the active view need not navigate or refetch unless refresh is intended or data needs it. Preserve necessary native form, auth, download and lifecycle semantics; do not prescribe a SPA, framework or cache.
 
 ## Location, scope and return
 
 Use the lightest wayfinding that makes current location, contained information, action/filter scope and return understandable. Stable navigation and active states help peers; breadcrumbs explain meaningful hierarchy; object titles should match navigation language. Contextual return can be more useful than hierarchy when preserving an interrupted task.
 
-Keep browser/system Back useful. Show search/filter scope when users could otherwise misread results, and preserve meaningful position and refinements when returning from an item.
+Keep platform Back useful; preserve meaningful position and refinements when returning from an item. Show search/filter scope when users could misread results.
 
 ## Findability controls
 
@@ -36,9 +42,11 @@ Search indexing, ranking, storage and backend query design remain outside interf
 
 ## Multi-step flows
 
-Use steps for meaningful sequence, dependencies or review boundaries; do not fragment a short independent form into a wizard. Keep current progress and remaining shape understandable, permit review/edit of earlier choices where allowed, and preserve valid work across errors and ordinary navigation.
+Use steps for real dependencies or review boundaries, not short independent forms. Show progress, branches and remaining work; permit earlier review/edit where allowed. Preserve valid input through errors and interruption; avoid repeated entry unless required.
 
-Avoid making users re-enter information the product already has unless actual security/legal/product rules require it. Make branching understandable and distinguish review from irreversible commitment when consequence warrants it. Define the user-facing result of interruption, expiry, partial completion or resumption from known product behavior.
+For configuration/rule editors, expose the current expression in domain language: nested scope, all/any combinations, operators, units and actual empty/default/unknown meanings. Make common cases direct and complex cases editable without flattening valid semantics. Preserve valid children when regrouping or changing their combination; show the resulting meaning before commitment. Separate saved, draft, active/paused and test/preview state where distinct. Stage incomplete creation until its actual valid commit point, rather than saving/activating a placeholder on navigation. Define actual save/autosave effects.
+
+During repeated edits/saves retain object, parent and position. Return directly when harmless; if dirty work would be lost, offer proportionate keep/discard/recovery. Cancel only the intended draft/subtask. Use authoritative facts for preview/test; make its draft or saved version, scope and actual effects clear, distinct from commitment. Handle expiry, partial completion and resumption from product truth.
 
 ## Complex interaction patterns
 
