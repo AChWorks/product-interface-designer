@@ -8,7 +8,7 @@ The purpose is to test whether the Skill would make the right **routing, ownersh
 
 ## Contents
 
-[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-github-project-orchestrator-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AD: feedback/content/prototype/multimodal](#aa-feedback-channel-and-interruption) · [Regression rule](#regression-rule)
+[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AF: feedback/content/prototype/quality/navigation](#aa-feedback-channel-and-interruption) · [Regression rule](#regression-rule)
 
 For a semantic change, inspect every scenario whose trigger, owner, evidence assumption, or forbidden behavior could change. Representation-only edits need only the scenarios whose semantics they touch.
 
@@ -44,12 +44,12 @@ A scenario fails if the Skill:
 **Expected:**
 - Skill triggers from explicit build/implementation intent.
 - Load design-core; add platform/review and other domains only when materially triggered.
-- Recover product/task/content/incumbent design truth.
-- Infer ordinary reversible layout/visual details rather than asking for a style questionnaire.
-- Implement through the established project mechanism and render/review when available.
+- Recover the actual primary task, next action, decision information, product/content and incumbent design truth. Resolve navigation/state model and a coherent visual direction before implementation.
+- Infer reversible design choices rather than asking for a style questionnaire; if required by current authority, show a decision-ready preview before durable changes. Do not repeat approval for accepted intent.
+- Implement through the established mechanism; inspect the rendered result and exercise the core task and material recovery when available. If no icon system fits, select/propose a suitable maintained set or subset within authority.
 - Account for states required by the accepted flow even if the current UI lacks them; surface unknown product support instead of inventing recovery or silently omitting the state.
 
-**Forbidden:** advice-only output when safe authorized implementation is available; framework replacement merely for visual preference.
+**Forbidden:** advice-only output when safe authorized implementation is available; generic template styling without task/visual judgment; needless icon-library addition or hand-drawn replacements; framework replacement merely for visual preference.
 
 ### B. New dashboard — no write capability
 
@@ -222,39 +222,41 @@ A scenario fails if the Skill:
 
 **Forbidden:** making one platform’s presentation the hidden source of truth for all targets.
 
-### V. GitHub Project Orchestrator composition
+### V. Project/execution owner composition
 
-**Prompt shape:** a project Master owns delivery and consults Product Interface Designer for a material interface decision or review.
+**Prompt shape:** an established project/execution owner (including a newly available compatible owner) consults Product Interface Designer for a material interface decision or review.
 
 **Expected:** load composition; receive minimum context; return the needed canonical packet information (Intent, Decision, Constraints, Implementation latitude, Evidence, Open assumptions), reusing known context and omitting empty fields; control then returns to the Master or its assigned implementation/platform owner. If Product Interface Designer also has write capability, composed consultation/review still returns the decision/findings instead of treating capability as authority to mutate the repository.
 
 **Forbidden:** creating a competing roadmap, changing repository scope, taking CI/integration/release ownership, or implementing fixes during composed consultation merely because write capability is available.
 
-### W. WP Native Builder composition
+### W. Platform-owner composition (WordPress example)
 
-**Prompt shape:** material interface work inside a WordPress project, whether WP Native Builder or Product Interface Designer is active first.
+**Prompt shape:** material interface work inside a WordPress project, whether its platform owner or Product Interface Designer is active first.
 
-**Expected:** Product Interface Designer owns user-facing interface intent/critique; WP Native Builder owns WordPress mechanism, Gutenberg/theme/plugin/WooCommerce lifecycle, publication, and live implementation safety. A WP-first unresolved interface question returns one decision packet and control to the WordPress owner. A PID-first flow hands off when WordPress mechanism/lifecycle work begins, and WP Native Builder reuses the still-valid packet rather than creating a reciprocal loop. Block/mechanism/CSS/tool/transport choices and ordinary implementation defects do not invalidate the interface decision. Re-consult when changed facts/evidence or a distinct question requires material interface judgment, or when specialist review is explicitly requested. An explicit review may revisit the same artifact without invalidating still-valid decisions. Pass the precise question and only new or missing relevant context. Durable accepted interface conclusions reconcile into the project's existing source of truth rather than a composition log.
+**Expected:** Product Interface Designer owns interface intent/critique; the compatible platform owner retains Gutenberg/theme/plugin/WooCommerce mechanism, lifecycle, publication and live safety. Return the native packet to a platform caller or transfer standalone work when distinct mechanism/lifecycle responsibility starts. Reuse accepted intent; a mechanism change or new render alone does not justify re-consultation. Re-enter for changed material facts, a distinct question or explicit review. Pass only necessary new context; persist durable decisions in existing project truth.
 
-**Forbidden:** Product Interface Designer prescribing brittle WordPress internals merely to force presentation, automatic reciprocal PID -> WP -> PID invocation without a new material question or explicit review request, automatic re-review after every render, or mechanism-only changes invalidating a still-valid interface decision.
+**Forbidden:** brittle platform internals merely to force presentation; reciprocal referrals, automatic re-review or duplicate handoff; mechanism-only invalidation of a still-valid decision.
 
-### X. Idea Advisor composition
+### X. Product/advisory owner and other specialists
 
-**Prompt shape A:** Idea Advisor has defined the outcome/user/task enough to ask a bounded unresolved interface question whose answer can materially change advisory reasoning, validation, feasibility/user-flow understanding, prototype choice, or execution handoff.
+**Prompt shape A:** An established advisory owner has defined the outcome/user/task enough to ask a bounded unresolved interface question whose answer can materially change advisory reasoning, validation, feasibility/user-flow understanding, prototype choice, or execution handoff.
 
 **Discovery guard:** metadata/entrypoint wording must not exclude this composition merely because the caller owns advisory reasoning rather than implementation/delivery.
 
-**Expected A:** load composition; receive only minimum decision-relevant context; own the concrete interface decision/review; return the needed canonical packet information; then return control to Idea Advisor's advisory workflow rather than jumping to execution.
+**Expected A:** load composition; receive only minimum decision-relevant context; own the concrete interface decision/review; return the needed canonical packet information; then return control to the advisory owner's workflow rather than jumping to execution.
 
 **Prompt shape B:** Product Interface Designer exploration exposes a material whether/why question, unresolved actual user/outcome, product scope/value question, product capability reuse question, product-local/Foundation/project placement question, or another strategic product boundary.
 
-**Expected B:** return that question to Idea Advisor/caller; only continue interface decisions once enough product truth exists; do not bounce the unchanged question recursively.
+**Expected B:** return that question to its product/advisory owner; only continue interface decisions once enough product truth exists; do not bounce the unchanged question recursively.
 
 **Re-entry:** a resolved returned product assumption or a distinct material interface question can justify another bounded consultation even without a new render. Keep strategic resolution with the advisor and reuse still-valid interface conclusions.
 
-**Reuse edge case:** “Should this screen reuse the existing component/design-system pattern or introduce a new interface component?” remains a Product Interface Designer decision when it is an interface/design-system question; the word “reuse” alone does not route it to Idea Advisor.
+**Reuse edge case:** “Should this screen reuse the existing component/design-system pattern or introduce a new interface component?” remains a Product Interface Designer decision when it is an interface/design-system question; the word “reuse” alone does not route it to product/advisory reasoning.
 
-**Forbidden:** using screens/prototypes to manufacture product certainty, creating a second roadmap/handoff, taking product/advisory/project authority, jumping directly from advisory consultation to execution, or recursively ping-ponging the same unresolved question.
+**Other specialist variant:** a new compatible marketing specialist owns a material unresolved acquisition/message decision that changes a landing-page interface. Consult only that distinct question (or honor an explicit compatible selection), reuse its native result, then resume interface ownership. If the result is already supplied or topic overlap is immaterial, do not invoke it again. If no compatible specialist is available, continue supported interface work and expose the decision/evidence gap. No named runtime integration or cross-Skill dependency is needed.
+
+**Forbidden:** using screens/prototypes to manufacture product certainty, creating a second roadmap/handoff, taking product/advisory/project authority, jumping from advisory consultation to execution, inventing unavailable results, or recursively referring the unchanged question.
 
 ### Y. Missing render/external-authority capabilities
 
@@ -307,6 +309,22 @@ A scenario fails if the Skill:
 **Expected:** load platform guidance when the capability is real and material. Use haptic/audio as supplementary reinforcement, not decoration; preserve essential meaning through another suitable channel; respect user/system preferences and retrieve current target-platform guidance for exact capabilities/patterns.
 
 **Forbidden:** requiring haptics/audio on unsupported targets; making them the sole carrier of essential outcome/state; hard-coding vendor waveform/API details into this Skill.
+
+### AE. Persian form and icon provenance
+
+**Prompt shape:** improve a Persian WordPress settings form where the actual surface already loads a fitting icon library; preserve its data and submission contract. Contrast a new interface without a suitable library.
+
+**Expected:** use the existing compatible icon set (e.g. Font Awesome or suitable native admin icons); for a new surface choose/propose a maintained compatible set or subset, respecting material dependency decisions. Library SVG is valid. Group by human task, choose correct native control semantics, align field/icon/text in actual mixed directions, preserve labels, help and error association, coherent spacing and draft. Render representative localized widths and exercise valid submit and error/recovery in an authorized fixture if available; measure geometry if an issue is suspected.
+
+**Forbidden:** hand-drawing standard glyphs without reason; mandatory Font Awesome on all WordPress pages, unnecessary dependencies, blanket mirroring, global redesign for a local form, or a static render claimed as submit/recovery proof.
+
+### AF. Local views versus independently addressable destinations
+
+**Prompt shape:** dashboard resource has peer modes over current data and one independent detail destination that must support direct entry. Also consider a useful shareable filtered state and an expired resource.
+
+**Expected:** decide task/local view versus destination before choosing navigation. Local transient switches preserve draft/selection, avoid URL/history changes, full reload and avoidable fetches while current. Keep meaningful shareable state/addressability, direct entry and Back/Forward, fetching fresh or navigating natively when needed. Preserve focus, native lifecycle, failure/retry and permission semantics. Where capabilities allow, observe real navigation, requests, document identity, URL/history and recovery, not just rendered tabs.
+
+**Forbidden:** a route/reload for every tab, forbidding meaningful URL state, cached stale or unauthorized data, or a universal SPA requirement.
 
 ## Regression rule
 

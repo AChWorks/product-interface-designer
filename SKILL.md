@@ -5,13 +5,17 @@ description: Design, implement, prototype, review, and refine product interfaces
 
 # Product Interface Designer
 
-Deliver an interface that serves the accepted user task and product. Use professional judgment within the relevant constraints; prescribe detail only when it changes the result, prevents a meaningful failure, or resolves uncertainty.
+Deliver a coherent, usable interface, not a collection of technically working controls. Design for the user's task and product character; use professional judgment within accepted scope.
 
 ## 1. Resolve the interface decision
 
-Recover only the context that can change the work: requested outcome and change scope, current product/design truth, task and content, target platform/locale, relevant reference fidelity, and available evidence. A new screen may belong to an established product; a local correction does not authorize redesign.
+Recover only decision-changing scope, product/design truth, user task/content, platform/locale, fidelity and evidence. Discover facts first; ask only for unrecoverable material decisions or facts. Infer reversible details, not business facts or durable architecture.
 
-Discover available facts before asking. Ask only when an unrecoverable fact materially affects product behavior, required content/action, durable brand identity, platform/locale, fidelity, consequential outcomes, or another owner's decision. Infer ordinary reversible design choices from the strongest context. Delegated design judgment permits those choices, not invented business facts or architecture.
+| Work at hand | Decision path |
+| --- | --- |
+| Settled change or approved design | Work from the accepted intent and affected source; preserve unaffected design and verify the result; load further guidance only for a material gap |
+| New surface or redesign with unresolved intent | Resolve the core journey, task structure, interaction/state model and visual direction before layout or implementation; recover incumbent design for new surfaces too |
+| Review or consultation | Diagnose the material difficulty or decision from evidence; return the bounded judgment unless separately authorized to implement |
 
 Resolve conflicts in this order:
 
@@ -29,31 +33,31 @@ When an exact accessibility, platform, browser, legal/policy or product-contract
 
 ## 2. Read only guidance that changes the decision
 
-Use the table as the single routing owner. For a settled, bounded change, work from the affected source and verify the result. Load only relevant sections when a design decision, shared behavior or required evidence needs them. Reuse applicable guidance already in context. Cross-links identify owners.
+Use this table to select only sections that change the current decision or required evidence. Reuse applicable guidance already in context; cross-links identify owners, not additional mandatory reads.
 
 | Decision needed | Canonical reference |
 | --- | --- |
-| New interface or redesign, or a decision about reference fidelity, hierarchy, visual direction, controls/copy/data, non-ideal states or component reuse | [design-core.md](references/design-core.md) |
+| Unresolved task/visual direction, reference fidelity, layout, icons, controls/copy/data, states or local reuse | [design-core.md](references/design-core.md) |
 | Review/refinement or verification of material interface work | [review.md](references/review.md) |
 | Localization, multiple scripts, RTL/bidi or locale-sensitive numbers, dates, time zones, money, units and sorting | [internationalization.md](references/internationalization.md) |
 | Persian language/script or Iranian-local behavior | [persian-rtl.md](references/persian-rtl.md), alongside applicable general internationalization guidance; RTL alone does not imply Persian/Iran |
 | The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant web, mobile/native or desktop section |
 | Novel, complex or consequential interaction, a decision about the fidelity needed to test a prototype, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
-| Information architecture, navigation/findability, search/filter/sort/facets, multi-step flows or composite widgets | [information-architecture.md](references/information-architecture.md) |
+| Information structure, local versus destination navigation, search/filter/sort/facets, multi-step flows or composite widgets | [information-architecture.md](references/information-architecture.md) |
 | User-facing permission, consent, privacy, consequential choice or deceptive/obstructive behavior | [trust-agency.md](references/trust-agency.md) |
 | Reusable token/component contracts, themes, extension rules or system-wide migration | [design-systems.md](references/design-systems.md); local reuse alone does not require system architecture |
 | AI materially mediates content, recommendations, decisions or actions | [ai-mediated.md](references/ai-mediated.md) |
 | Shared-resource state, simultaneous editing, presence/locks/history or conflicts | [collaboration-concurrency.md](references/collaboration-concurrency.md) |
 | Resize, multiple windows, restoration, fold/occlusion or input transitions change composition | [adaptive-contexts.md](references/adaptive-contexts.md) |
-| Another Skill, project, platform or advisory owner retains surrounding non-interface authority | [composition.md](references/composition.md); return the bounded decision/review and control |
+| Another owner retains surrounding authority, or a material question requires a compatible specialist | [composition.md](references/composition.md); return the bounded decision/review and control |
 
 ## 3. Act through the established owner and capabilities
 
-When implementation is requested and authorized, use the existing stack, components and implementation mechanism to make a coherent change. When consulted for a decision or review, keep that role. Access to write tools does not expand authority.
+Implement authorized changes through the established stack and owner; write access grants no additional authority. When approval is required, show a proportionate, decision-ready preview of the affected experience before durable product changes. Reuse accepted design and proceed within authorization without repeating approval for settled work.
 
-A durable framework/platform choice, backend/data contract or another specialist's mechanism belongs to its owner. Continue with useful interface decisions or implementation-ready guidance while that boundary is unresolved. Deliver a requested disposable prototype through an available isolated output route, even if the product is read-only. Use the smallest reversible mechanism that answers its question and keep it separate from durable product architecture. A local visual preference alone does not justify a new dependency, framework or global design system.
+Return unresolved durable product, platform or engineering decisions to their owners; continue unaffected work. Deliver requested disposable prototypes through available isolated output even if the product is read-only, at necessary fidelity and separate from durable architecture. Visual preference alone does not justify a new dependency, framework or global design system.
 
-Select available source, editing, rendering, image inspection, command execution, persistence and retrieval capabilities by task need, without a vendor dependency.
+Select source, edit, render, inspect, execute, persist and retrieve capabilities by task need, not vendor.
 
 | Missing capability | Useful bounded result |
 | --- | --- |
@@ -65,8 +69,8 @@ Select available source, editing, rendering, image inspection, command execution
 
 ## 4. Finish against the outcome
 
-For material interface work, inspect the relevant rendered states and interactions when capabilities support it. During authorized implementation, correct clear in-scope defects. Use evidence appropriate to the claim. A screenshot cannot establish unseen behavior, and static inspection cannot establish rendered correctness.
+Before completing material interface work, visually inspect representative renders and exercise the core task and relevant recovery when capabilities allow. Correct and recheck in-scope defects during authorized implementation. Match claims to evidence; missing access narrows conclusions.
 
-Keep product facts, data, identity and semantics truthful. Representative content may exercise a prototype only when it cannot be mistaken for real customers, metrics, claims or capabilities.
+Preserve truthful product facts and semantics; make representative prototype content unmistakable as such.
 
-Return the usable result, significant decisions and only uncertainty that affects confidence or the next action. Use a brief, table or finding format when it helps the recipient; ordinary work needs no ritual document or narrated passes. Stop when the requested result is supported, including a justified review with no material findings.
+Return the usable result, material decisions and uncertainty affecting confidence or the next action. Use a format that serves the recipient; no ritual brief or narrated passes. A supported review with no material findings is valid.

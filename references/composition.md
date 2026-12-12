@@ -4,31 +4,29 @@ Product Interface Designer is the interface specialist within the caller's exist
 
 ## Contents
 
-[Consultation](#bounded-consultation) · [Ownership](#decision-ownership) · [Packet](#interface-decision-packet) · [Reuse](#reuse-and-re-entry) · [Standalone/state](#standalone-use-and-durable-state)
+[Consultation](#bounded-consultation) · [Ownership](#decision-ownership) · [Selection/transfer](#specialist-selection-and-transfer) · [Packet](#interface-decision-packet) · [Reuse](#reuse-and-re-entry) · [Standalone/state](#standalone-use-and-durable-state)
 
 ## Bounded consultation
 
-The caller supplies or identifies only context that changes the interface decision: accepted outcome/question, relevant product/design truth, target platform/locale, authority boundaries and source/rendered evidence. Full project history or a duplicate brief is unnecessary. Recover a missing fact from available authority; return an unresolved material product/policy/architecture decision to its owner.
-
-Make or review the interface decision, then return the bounded result and control. In a consultation, write capability does not authorize implementation. A separately assigned implementation role can use the decision, but remains a distinct responsibility within the established owner's scope.
+Recover only the question/outcome, relevant product/design facts, target platform/locale, authority and evidence that can change the interface decision. Return missing material product, policy or architecture facts to their owner. When consulted, decide or review the interface and return the native packet and control; implementation is a separate assignment.
 
 ## Decision ownership
 
 | Concern | Owner |
 | --- | --- |
-| Hierarchy, visual/interaction/copy/locale/accessibility intent, adaptive behavior, interface-system decisions and review | Product Interface Designer when active |
-| Scope, priorities, dependencies, repository authority, task/implementation coordination, CI, integration, release and continuity | GitHub Project Orchestrator / active Master |
-| Platform implementation mechanism and lifecycle; WordPress owner/mechanism, Gutenberg serialization, theme/plugin/WooCommerce behavior and publication | Active platform owner; WP Native Builder for WordPress |
-| Whether/why to build, unresolved product value/outcome, product capability reuse and product-local/Foundation/project placement | ACh Idea Advisor or caller |
-| Business, security/privacy/data, legal or other durable product contracts | The corresponding authoritative source and owner |
+| User-facing hierarchy, visual/interaction/copy/locale/accessibility intent, adaptive behavior, interface-system decisions and review | Product Interface Designer |
+| Scope, priority, repository authority, task coordination, CI, integration, release and continuity | Established project/execution owner |
+| Platform implementation mechanism, lifecycle and publication | Active platform owner |
+| Whether/why to build, product value/outcome, product capability reuse and product-local/Foundation/project placement | Established product/advisory owner |
+| Business, security/privacy/data, legal and other durable contracts | Corresponding authority |
 
-Each decision has one owner; another Skill can contribute constraints or evidence without becoming a parallel authority. Interface accessibility/adaptive intent remains with PID while the platform owner supplies correct semantics/mechanism. Interface/perceived-performance constraints do not transfer backend capacity or architecture ownership.
+Keep one owner per decision; contributing evidence transfers no authority. Interface intent does not own platform semantics or backend capacity/architecture. For example, WordPress mechanisms (Gutenberg serialization, themes/plugins, WooCommerce lifecycle and publication) remain with their competent owner; allow mechanism changes that preserve interface intent. Ordinary component/pattern reuse is an interface decision, not product capability placement. Unresolved strategic product questions belong to advisory reasoning, not invented certainty from a prototype.
 
-With Orchestrator, return the interface result to the Master or its assigned execution owner. Do not create a second roadmap, repository plan or delivery process.
+## Specialist selection and transfer
 
-With WP Native Builder, define the intended experience while WordPress owns how to realize it safely. Allow mechanism changes that preserve intent rather than prescribing brittle internals to force a visual preference.
+Reuse valid native results. Select available specialists by capability/native contract for distinct questions with material benefit over coordination/context cost, or explicit compatible selection within scope; overlap alone is insufficient. Pass the bounded question, missing/changed context, evidence and authority. Prefer in-context consultation and direct return; relay only when needed.
 
-With ACh Idea Advisor, proceed when enough product truth supports a bounded interface question; the result returns to advisory reasoning, not automatically to execution. If design exposes an unresolved whether/why, capability-reuse or product-placement question, return it. Ordinary component/pattern reuse remains an interface decision; the word “reuse” alone does not transfer it to the advisor.
+Return results to the caller or assigned receiver, not from advisory consultation directly into execution. In standalone work, transfer distinct downstream responsibility to a compatible owner with the packet, without restarting accepted work or granting authority. If unavailable, continue supported decisions/guidance and expose the material gap; do not invent execution.
 
 ## Interface-decision packet
 
@@ -47,16 +45,8 @@ These are information needs, not mandatory headings. Reuse context the caller al
 
 ## Reuse and re-entry
 
-Reuse an accepted decision while its assumptions remain valid. In a WP-first flow, return the decision to WordPress; in a PID-first flow, hand off when WordPress mechanism/lifecycle work begins and let WordPress continue from that decision.
-
-Block/mechanism/CSS/tool/transport choices and ordinary implementation defects do not by themselves invalidate interface intent. Re-consult within the caller's workflow when changed facts/evidence, a resolved returned assumption or a distinct question requires material interface judgment, or when specialist review is explicitly requested. Reuse still-valid conclusions; a review request does not itself invalidate them.
-
-Pass the precise question and only new or missing context needed for it. A new render alone does not require consultation. Resolve the bounded question, return control, and do not bounce the same unresolved question recursively.
+Mechanism/CSS/tool/transport changes, ordinary implementation defects or a new render do not by themselves invalidate interface intent. Re-enter only for changed facts/evidence or resolved assumptions requiring material judgment, a distinct question, or requested specialist review. Reuse still-valid conclusions even during review. Never refer the same unresolved question recursively.
 
 ## Standalone use and durable state
 
-Without another specialist, design, review and implement authorized UI work through established mechanisms as described in SKILL.md. Standalone use does not create repository/release authority or establish unverified platform correctness.
-
-Persist accepted interface conclusions only when future work needs them, in the project's existing source of truth. Useful outputs may include a shared direction/component change, locale/platform constraint, material open risk or implemented artifact. Do not create a composition log or duplicate project/design state merely because the Skill participated.
-
-Invocation mechanism and provider/tool names do not change these boundaries.
+Use the standalone workflow in SKILL.md without mandatory neighboring Skills. Persist accepted interface conclusions only when future work needs them (e.g. shared direction/component contract, locale constraint or material open risk) in existing project truth, not a composition log. Invocation/provider does not change authority.

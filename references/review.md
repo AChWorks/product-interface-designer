@@ -26,22 +26,23 @@ Judge against the accepted outcome, product/design truth, actual platform/locale
 | Measurement, accessibility tools and actual assistive/input exercise | Findings within the method and coverage used |
 | Actual user/task evidence | Usability observations within the tested users, tasks and context |
 
-These evidence types answer different questions. A screenshot cannot prove unseen interactions; source cannot prove rendered typography or overflow. Automated accessibility checks do not establish full accessibility, and a working render does not establish usability. [human-factors.md](human-factors.md) owns deeper task evidence when material.
+Source cannot prove rendered typography/overflow; screenshots cannot prove unseen behavior; automated accessibility checks and working renders cannot establish full accessibility or usability. [human-factors.md](human-factors.md) owns deeper task evidence.
 
-Use representative content and supported sizes. When exact coverage is unknown, choose compositions that expose likely changes without calling them exhaustive certification. Missing capability narrows the conclusion rather than stopping useful review.
+Choose representative content/states/sizes that expose likely failures, not a fixed matrix. Distinguish visual inspection, automated checks and unseen states. Missing capability narrows claims.
 
 ## Implementation and rendered behavior
 
 Static inspection can reveal unreachable conditional states, inappropriate semantics, fragile fixed dimensions, inconsistent shared patterns or missing async/recovery handling. A fixed size or absolute position is a risk only when it conflicts with the actual content or behavior; confirm rendering-dependent conclusions when possible.
 
-In the running result, inspect what the change can affect:
+In the running result, exercise the task from entry to outcome and material recovery, not isolated controls alone. Select acceptance-relevant concerns:
 
-- **Hierarchy and density:** the intended task is visible; grouping, action priority and spacing support it; decorative containers do not obscure structure.
-- **Typography and visual states:** real fonts/weights load, fallback and mixed scripts remain usable, labels and wrapping fit actual content, and focus/selection/status remain distinct in supported themes.
-- **Layout and reflow:** long content, localization, zoom/text scaling and narrow/wide compositions do not lose required information or operation. Check relevant navigation changes, scrolling, overlay bounds, cropping and sticky/fixed content that can obscure focus.
-- **State continuity:** loading, empty/partial data, failure/retry, access limits, unavailable actions, success, unsaved work and destructive recovery behave as the product promises. Async refresh or hydration must not erase input or orientation.
+- **Hierarchy and craft:** task and next action apparent; grouping, role-based spacing, alignment, density and component treatment fit direction without clutter/competition.
+- **Controls and typography:** actual fonts/weights, mixed scripts, readable associated labels/help/errors; inspect field/icon/text clearance, centering, direction, native affordances and focus/selection/status in supported themes. Measure suspected geometry failures.
+- **Layout and reflow:** representative long/localized content, text scaling and narrow/wide compositions preserve information and operation; inspect affected scrolling, overlays, crop and sticky/fixed content.
+- **Navigation and continuity:** exercise relevant local switches, destinations, direct entry and Back/Forward. Observe URL/history, document/region updates, necessary requests/freshness, focus/scroll and draft continuity, not just menu appearance.
+- **State and recovery:** loading, partial/empty data, unavailable actions, errors/retry, success and unsaved or destructive recovery follow the actual product contract. Async updates must not erase valid work or misstate acceptance.
 
-Test affected size/orientation/input transitions where the product supports them. Recomposition can change navigation, content order and data presentation; device labels alone do not define the behavior. Locale, platform and adaptive details remain with their respective owners.
+Exercise affected orientation/input transitions where supported.
 
 ## Accessibility and interaction
 
@@ -68,14 +69,15 @@ Diagnose a concrete failure and choose the smallest correction that serves the t
 | Observation | Decision | Evidence that matters |
 | --- | --- | --- |
 | Long translated labels overlap an action at a supported narrow width | Let content grow or recompose the affected control group; preserve meaningful labels | Render relevant long content at that width and with supported text scaling |
-| Routine and destructive actions compete equally in a dense work queue | Set prominence from the actual task and consequence; keep genuinely co-equal choices when appropriate | Inspect the rendered hierarchy and exercise the affected action/state paths |
+| Search icon overlaps an LTR identifier inside an RTL form | Reserve the control's real leading slot; align the glyph and text without reversing the field or hiding native affordances | Inspect the rendered mixed-direction field and measure clearance if needed |
+| Switching local resource views reloads the shell or drops an unsaved draft | Keep the local state/context; reserve navigation history and fresh fetches for meaningful changes | Exercise switches and Back/Forward where applicable; observe document, requests and draft |
 | An approved expressive brand remains legible and supports the task | Preserve it; resemblance to a trend is not a defect | Authoritative design intent and the relevant rendered result |
 
 A visual correction cannot resolve unknown product behavior. Return that material decision to its owner instead of designing around an invented rule.
 
 ## Correct and report
 
-During authorized implementation, correct clear in-scope defects before completion. A consulted reviewer returns findings and control; write capability alone does not authorize fixes. Stop when the requested quality bar is supported, without expanding into unrelated redesign or manufacturing findings.
+During authorized implementation, correct clear in-scope defects and recheck the affected result. A consulted reviewer returns findings and control. Stop at the supported quality bar, not unrelated redesign or manufactured findings.
 
 Prioritize user harm or blocked tasks, accessibility/interaction failures, broken layout/state behavior, contradictions with product truth, then material polish. Keep subjective alternatives distinct.
 

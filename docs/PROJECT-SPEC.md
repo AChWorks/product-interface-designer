@@ -1,12 +1,8 @@
 # Product Interface Designer — Project Specification
 
-Status: **v0.2 RELEASED**
-
 Repository: `AChWorks/product-interface-designer`
 
 This file owns durable product intent, scope, boundaries, and architecture constraints. GitHub Issues/PRs own live work and release planning. Source provenance is owned by `docs/SOURCE-STRATEGY.md`; instruction-authoring/composition structure is owned by `docs/INSTRUCTION-ARCHITECTURE.md`.
-
-First public release: **v0.1**, tagged at `1de9c1042f850f20c7279375c9860347c9a13d76`.
 
 ## 1. Outcome
 
@@ -15,7 +11,7 @@ Build a compact, provider-neutral **product-interface decision Skill** that mate
 The Skill should help an AI make better UI/UX decisions, not merely apply visual styling. It should:
 
 - recover enough product, user, task, content, platform, locale, and incumbent-design truth before deciding;
-- turn that evidence into clear interface decisions another AI or implementation specialist can execute;
+- turn that evidence into task-first interaction structure, coherent product-specific visual craft and clear interface decisions another AI or implementation specialist can execute;
 - when used standalone and an established safe project mechanism exists, implement authorized UI changes without treating execution capability as new project/platform/repository authority;
 - preserve established product language for bounded changes and reconsider it deliberately for explicit redesigns;
 - reason about visual hierarchy, interaction architecture, information architecture, usability, accessibility, responsive/adaptive behavior, trust/privacy/consent, interface copy, motion, data presentation, localization, and non-ideal states;
@@ -23,7 +19,7 @@ The Skill should help an AI make better UI/UX decisions, not merely apply visual
 - support design-system work when the task genuinely requires reusable system decisions;
 - support AI-mediated interfaces and collaborative/adaptive interaction when relevant without imposing them on ordinary products;
 - treat Persian/RTL as a first-class conditional specialization within a broader internationalization model;
-- compose cleanly with project-management and platform-specialist Skills without becoming a second project manager or implementation owner.
+- compose with compatible project, platform, advisory and other specialists by capability and native contract without duplicate authority or a mandatory dependency.
 
 The goal is **better interface judgment with less ambiguity and less duplicated instruction**. Assume a capable AI: specify outcomes, decision-changing constraints, important exceptions and sufficient evidence while leaving ordinary execution details to professional judgment. Instruction length or process compliance is not a substitute for a useful interface result.
 
@@ -70,31 +66,16 @@ It does **not** own:
 - backend/infrastructure/database architecture;
 - security/privacy implementation mechanisms outside the interface surface;
 - platform-specific implementation ownership when an active specialist owns that decision;
-- WordPress mechanism/lifecycle decisions when WP Native Builder is active;
+- WordPress mechanism/lifecycle decisions when a competent platform owner is active;
 - durable business/product facts owned by authoritative project/product sources.
 
 Standalone use remains supported; missing neighboring Skills must not create fake dependencies.
 
 ## 4. Composition model
 
-Product Interface Designer is a **specialist consulted for interface decisions**.
+Product Interface Designer owns the interface decision, including when consulted by another owner. Retain standalone use, bounded consultation, direct return/transfer, result reuse and clear authority boundaries. Select compatible specialists by available capability/native contract and material need, not a fixed inventory. Neither composition nor handoff grants new implementation, integration or release authority.
 
-When another Skill/project/platform owner retains surrounding non-interface authority:
-
-1. the caller retains authority for its own workflow;
-2. Product Interface Designer receives the smallest sufficient product/task/platform/locale/design context;
-3. Product Interface Designer returns the canonical interface-decision packet;
-4. the caller resumes its owning workflow;
-5. implementation/integration remains with the existing implementation/platform/project owner when applicable;
-6. when later implementation produces an interface and review is material, Product Interface Designer may review it without becoming the workflow coordinator.
-
-Specific boundaries:
-
-- **GitHub Project Orchestrator:** owns scope, dependencies, repository mutation, coordination, integration, release, and continuity; invokes Product Interface Designer for material UI/UX decisions or review.
-- **WP Native Builder:** Product Interface Designer owns user-facing design/UX intent; WP Native Builder owns WordPress/Gutenberg/theme/plugin/WooCommerce mechanism and lifecycle safety.
-- **ACh Idea Advisor:** owns materially unresolved product/outcome, product capability reuse, and product-local/Foundation/project placement decisions; Product Interface Designer should not hide an unresolved product decision inside interface design.
-
-Detailed composition/return-shape rules live in `docs/INSTRUCTION-ARCHITECTURE.md` and the runtime composition reference.
+The canonical [composition reference](../references/composition.md) owns the detailed responsibilities, six-field interface-decision packet, selection and re-entry contract. [INSTRUCTION-ARCHITECTURE.md](INSTRUCTION-ARCHITECTURE.md) owns authoring design.
 
 ## 5. Skill architecture
 
@@ -136,8 +117,8 @@ Durable expectations include:
 - distinguish mandatory safety/legal/accessibility/platform constraints from user aesthetic preferences;
 - preserve incumbent design for bounded changes unless change is justified;
 - reduce cognitive burden and support recognition, predictability, learnability, control, recovery, and error tolerance;
-- treat navigation/findability/information architecture as interaction structure, not merely page chrome;
-- distinguish visual correctness from task usability; do not claim user-task validation without corresponding evidence;
+- treat navigation/findability as interaction structure, distinguishing local task views from addressable destinations and preserving useful continuity without avoidable reloads;
+- distinguish visual correctness from task usability; inspect representative rendered results and exercise the main user task and material recovery when available, without claiming user-task validation from weaker evidence;
 - avoid deceptive or coercive interface patterns and make consequential consent/permission/data-sharing choices understandable;
 - keep design systems proportional and reusable rather than decorative documentation;
 - keep locale-specific behavior conditional and make general internationalization concerns explicit;
@@ -180,45 +161,10 @@ The project contains original Product Interface Designer instructions and curren
 
 Conceptual references may inform original synthesis without becoming runtime dependencies. Future direct copy/translation/transformation/adaptation of third-party material requires exact provenance and license/NOTICE/attribution handling before integration.
 
-## 11. Release history and evolution
+## 11. Release and recovery
 
-### v0.1
+GitHub [Releases](https://github.com/AChWorks/product-interface-designer/releases) own version, package identity and release history. This specification is the durable intent, not a release inventory.
 
-v0.1 established the provider-neutral control plane, core design reasoning, Persian/RTL specialization, platform routing, review behavior, composition boundaries, source-independent synthesis model, and canonical packaging.
-
-### v0.2
-
-Released as **Product Interface Designer v0.2** on tag `v0.2` at `c2eede9372549897b7ed59ba011a69e2e7fd7723`.
-
-Canonical runtime asset: `product-interface-designer-v0.2.zip` — SHA-256 `36d9fd415f02f579d974aee3325fce3d2d04680df2ca02c8029339e861d54698` (61,092 bytes).
-
-v0.2 implements the accepted post-v0.1 direction without reintroducing source-shaped structure:
-
-- explicit AI-legible precedence/routing and current-authority gates;
-- formal consulted-specialist composition and interface-decision packets;
-- human-factors/usability-evidence reasoning;
-- information architecture, findability, and complex interaction guidance;
-- trust/privacy/consent/user-agency and anti-deceptive-interface guidance;
-- general internationalization/localization with Persian/RTL as a specialization;
-- proportional design-system decision support;
-- conditional AI-mediated interface guidance;
-- conditional collaboration/concurrency and adaptive-context guidance.
-
-The v0.2 release continues the canonical **Product Interface Designer** identity.
-
-## 12. Locked decisions
-
-- Name: `product-interface-designer`
-- Repository: `AChWorks/product-interface-designer`
-- Scope: product interface design/UX/interaction/visual quality across web, mobile, desktop
-- Role: interface decision specialist; not project manager or platform mechanism owner
-- Persian/RTL: first-class conditional specialization
-- Source model: original synthesis; upstream sources are not runtime dependencies
-- Provider model: provider-neutral core; provider-specific metadata adapter-only
-- Composition: complementary to GitHub Project Orchestrator, WP Native Builder, and ACh Idea Advisor
-- Ecosystem: Koinon-aligned, not Koinon runtime-dependent
-- License: MIT
-
-## 13. Recovery
+### Recovery
 
 A fresh Master should read this specification, inspect current GitHub Issues/PRs and `main`, then continue the highest-value open work. Current repository/GitHub state outranks old chat history. Mutation scope does not extend to related repositories without separate authorization.

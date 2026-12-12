@@ -4,25 +4,23 @@ Use the relevant sections for product-interface decisions. Change scope and auth
 
 ## Contents
 
-[Scope](#change-scope) · [Direction](#product-direction) · [Fidelity](#reference-fidelity) · [Hierarchy/layout](#hierarchy-and-layout) · [Typography/visual roles](#typography-and-visual-roles) · [Controls/copy](#controls-and-interface-copy) · [Data](#data-presentation) · [Feedback/states](#feedback-and-non-ideal-states) · [Reuse/refinement](#reuse-and-refinement)
+[Scope](#change-scope) · [Direction](#product-direction) · [Fidelity](#reference-fidelity) · [Hierarchy/layout](#hierarchy-and-layout) · [Typography/visual roles](#typography-and-visual-roles) · [Icons](#icon-selection) · [Controls/copy](#controls-and-interface-copy) · [Data](#data-presentation) · [Feedback/states](#feedback-and-non-ideal-states) · [Reuse/refinement](#reuse-and-refinement)
 
 ## Change scope
 
 | Accepted work | Design decision |
 | --- | --- |
-| New interface or surface | Derive direction from the product, task and content. A new surface can still belong to an established product; recover its design truth first. Establish only enough shared visual language for coherence. |
+| New interface or surface | Derive task structure and visual direction from product truth; extend existing visual language where appropriate. |
 | Targeted modification | Preserve incumbent tokens, type, components, information architecture, interaction vocabulary and terminology except where the accepted change requires adjustment. Make the smallest coherent change. |
 | Redesign | Deliberately reconsider composition, type, color, density, imagery, component expression and motion. Retain product capabilities, content semantics, validated terminology, business rules, integrations and mandatory constraints unless their authoritative owner changes them. Recoloring the old layout may not solve the accepted problem. |
 
 ## Product direction
 
-Let the user task, content, usage frequency, consequence of mistakes, available brand evidence and actual input context determine the design. An operations screen may need stable comparison and low interruption; an introduction surface may give imagery and sequencing more room. These are task priorities, not fixed page genres.
+Trace the user's entry, primary job, decision information, action and resulting state. Remove avoidable steps, repeated input and competing decisions before styling. Keep frequent actions/feedback within reach and reveal secondary complexity when useful. Choose density and prominence from frequency, consequences, content and input context.
 
-Use the product's own language, materials, data and imagery to establish character. Prefer real content when available; clearly representative content can expose wrapping, density and state problems during exploration. A short direction is useful when several decisions need a shared rationale, not as a compulsory preliminary document.
+For new work, choose type, hierarchy, color, spacing rhythm, imagery and component expression together from product character, brand evidence, real content and use. A console can be dense and distinctive; an introduction spacious and expressive. Aim for contemporary craft, not a prescribed trend. If direction is weak or uncertain, compare relevant alternatives or current references and adapt useful qualities. Use realistic content to expose layout/state problems.
 
-Density, distinctiveness, contrast, ornament and motion are independent choices. A dense interface can be distinctive; expressive typography does not require animated decoration. Common conventions remain valuable when they support the task.
-
-For a strong visual device, identify what product meaning, hierarchy, state, interaction or intentional character it contributes. If it could move unchanged to an unrelated product, reconsider whether it is doing useful work. Keep established expression and familiar conventions when justified; do not manufacture novelty or remove an intentional identity cue merely because it is common elsewhere.
+Reconsider generic layouts or default controls that fail the task/product rather than adding decoration. Preserve intentional character and familiar useful conventions. Each visual device needs meaning, affordance or deliberate expression. Record direction only when shared rationale helps.
 
 ## Reference fidelity
 
@@ -40,9 +38,9 @@ Make the intended reading and action order apparent through information order, g
 
 When a surface is confusing, first reduce unnecessary visual competition, remove redundant labels or duplicate actions, and clarify grouping. Keep one dominant action in a decision area unless the task has genuinely co-equal outcomes. Adding another border or heading will not repair an unclear decision model.
 
-Choose composition and density from the content and task. Keep actions near the information that justifies them, preserve readable line widths, and use repetition to establish rhythm with meaningful exceptions. Empty space can serve composition; it should not hide a weak information structure. Exercise short, typical and long content rather than protecting one ideal string.
+Keep actions near context, line widths readable and spacing deliberate. Related labels/values/help/controls belong closer than independent groups; reuse role-based spacing, alignment and optical padding, not identical gaps. Empty space should serve composition. Exercise short/typical/long content and recompose for available space.
 
-Secondary complexity can be disclosed when needed. In-context interaction usually preserves orientation better than interruption, but the significance of a decision governs the final choice. Responsive composition may reorder or transform content; it is not merely a scaled-down desktop layout.
+Prefer in-context interaction when it preserves orientation; interrupt only when the decision merits it.
 
 ## Typography and visual roles
 
@@ -50,13 +48,17 @@ Use incumbent typefaces for bounded changes. For new work, choose for content, s
 
 Build color from semantic roles: surface, text, action, focus/selection, status and data. Reuse project tokens; place accents where attention or identity is earned. Essential meaning needs a channel beyond color. Themes need deliberate role relationships, not mechanical inversion.
 
-Shape, border, shadow, blur and elevation should make relationships understandable. Coherence does not require applying the same treatment to every object; nested shapes should be optically related. Use a coherent icon language to clarify actions and categories, with directional meaning appropriate to the actual interface. Imagery should explain, orient, demonstrate or express the product, with deliberate cropping, aspect ratio and treatment.
+Use shape, border, shadow and elevation to express relationships, with optically coherent nested geometry. Imagery should explain, orient, demonstrate or express the product; choose cropping, aspect ratio and treatment intentionally.
+
+### Icon selection
+
+Inspect icon availability on the actual surface. Reuse a fitting established/native set (e.g. loaded Font Awesome in WordPress or native Dashicons on compatible admin surfaces). If none fits, choose/propose a maintained compatible set or upstream subset based on stack, footprint and license; resolve material dependency/style choices with the owner. Library SVGs are valid; custom drawing needs an unmet semantic/brand need. Keep weight, scale, optical alignment, direction and meaning coherent; label ambiguous actions.
 
 ## Controls and interface copy
 
 Controls should expose what will happen and the state needed to decide. Use specific action or destination labels and consistent vocabulary across the action, progress, success and failure. Give prominence according to actual priority and consequence.
 
-Group form fields by the user's task rather than the backend schema. Use persistent meaningful labels, explain requirements where they matter, preserve recoverable input and make irreversible outcomes explicit. Do not collect data before the product needs it. Navigation should make location, destination and return predictable; additional navigation levels need an information-architecture reason.
+Group fields by task, not backend schema. Match controls to actual choice/input (e.g. fixed select versus editable suggestion). Associate persistent labels, requirements, help and errors with fields. Align related heights, baselines and icon slots; reserve value space, prefixes/suffixes and native affordances for actual field direction. Size for content/use. Reuse shared primitives, separate independent actions, retain valid input through correction, collect only needed data and expose irreversible outcomes.
 
 Write in the user's domain language while preserving authoritative technical terms and identifiers where simplification would lose accuracy. Put decision-relevant information first. If lengthy instructions mainly explain ordinary controls, simplify the interaction before adding prose. Error, empty, blocked and permission states should offer the next useful step when one exists, without blame. Keep guidance beside its decision and use calm, unambiguous language where consequence or stress matters.
 

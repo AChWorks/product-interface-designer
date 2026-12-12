@@ -8,15 +8,21 @@ This reference owns interface structure, wayfinding and complex interaction-patt
 
 ## Information structure
 
-Resolve the user's objects, tasks and relationships before choosing tabs, sidebars, cards or menus. Distinguish hierarchy from peers, stable global destinations from local/contextual ones, and utility/account/help from the task structure.
+Resolve user objects, tasks and relationships before choosing navigation. Distinguish hierarchy from peers, global destinations from local views and utility/account/help from task structure. Give concepts stable homes/domain labels; cross-links need not create conflicting taxonomies. Backend boundaries are not navigation.
 
-Give important concepts a stable home and predictable domain labels. Cross-links can provide alternative paths without contradictory taxonomies. Backend service boundaries do not become navigation merely because they exist.
+| User intent | Interaction model |
+| --- | --- |
+| Switch modes or views of the same task/resource | Local controls, preserve draft/selection/context; no full reload or avoidable request with current data, no URL/history mutation for transient state |
+| Open a meaningful independent destination or share/resume a specific state | Addressable state with direct entry, refresh and Back/Forward as applicable; update only needed regions when safely supported |
+| Refresh stale/missing data or cross a real lifecycle/authority boundary | Fetch or navigate as needed; preserve usable context and native semantics, freshness, errors and recovery |
+
+Use tabs for peer views, not unaddressable substitutes for meaningful destinations. Not every menu item is a route. Preserve necessary native form, auth, download and lifecycle semantics; do not prescribe a SPA, framework or cache.
 
 ## Location, scope and return
 
 Use the lightest wayfinding that makes current location, contained information, action/filter scope and return understandable. Stable navigation and active states help peers; breadcrumbs explain meaningful hierarchy; object titles should match navigation language. Contextual return can be more useful than hierarchy when preserving an interrupted task.
 
-Keep browser/system Back useful. Show search/filter scope when users could otherwise misread results, and preserve meaningful position and refinements when returning from an item.
+Keep platform Back useful; preserve meaningful position and refinements when returning from an item. Show search/filter scope when users could misread results.
 
 ## Findability controls
 
