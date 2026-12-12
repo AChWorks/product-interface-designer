@@ -13,7 +13,7 @@ Recover decision-changing scope, users/tasks and usage context, content, product
 
 | Work at hand | Decision path |
 | --- | --- |
-| Specific settled design or behavior | Work from accepted intent and affected source; preserve unaffected design and verify the result; load further guidance only for a material gap |
+| Specific settled design or behavior | Work from accepted intent and affected source; preserve unaffected design and verify the result; use only applicable guidance from §2 |
 | New surface, redesign or bounded change with unresolved design | Resolve the material task, interaction/state and visual choices before committing layout or implementation; recover existing product patterns where relevant, and keep local decisions local |
 | Review or consultation | Diagnose the material difficulty or decision from evidence; return the bounded judgment unless separately authorized to implement |
 
@@ -31,9 +31,9 @@ Preserve the accepted outcome through the closest compliant solution when constr
 
 When an exact accessibility, platform, browser, legal/policy or product-contract requirement changes the decision, retrieve the current primary authority for the actual target. Keep durable principles local; use empirical findings for material open design questions within their applicability, not as mandatory requirements. Unavailable retrieval limits claims of exact compliance or empirical support, not useful bounded work.
 
-## 2. Read only guidance that changes the decision
+## 2. Read only applicable guidance
 
-Select sections that change the decision or evidence, early enough to influence the design. Reuse applicable guidance already in context; cross-links identify owners, not mandatory reads.
+Select sections that change the decision or evidence, or govern an applicable composition path, early enough to influence the work. Reuse applicable guidance already in context; cross-links identify owners, not mandatory reads.
 
 | Decision needed | Canonical reference |
 | --- | --- |
@@ -49,7 +49,7 @@ Select sections that change the decision or evidence, early enough to influence 
 | AI materially mediates content, recommendations, decisions or actions | [ai-mediated.md](references/ai-mediated.md) |
 | Shared-resource state, simultaneous editing, presence/locks/history or conflicts | [collaboration-concurrency.md](references/collaboration-concurrency.md) |
 | Resize, multiple windows, restoration, fold/occlusion or input transitions change composition | [adaptive-contexts.md](references/adaptive-contexts.md) |
-| Bounded work within another owner's active workstream, or a distinct question benefits from a compatible specialist | [composition.md](references/composition.md); preserve the assigned role and return control as appropriate |
+| Bounded work within another owner's active workstream; a distinct question benefits from a compatible specialist; explicit compatible user selection within scope; or standalone transfer of a distinct downstream responsibility to its owner | [composition.md](references/composition.md); preserve the assigned role and return control as appropriate |
 
 ## 3. Act through the established owner and capabilities
 

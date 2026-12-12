@@ -232,9 +232,9 @@ A scenario fails if the Skill:
 
 ### W. Platform-owner composition (WordPress example)
 
-**Prompt shape:** material interface work inside a WordPress project, whether its platform owner or Product Interface Designer is active first.
+**Prompt shape:** material interface work involving a distinct WordPress platform responsibility, whether its platform owner or Product Interface Designer is active first; include settled standalone design moving into authorized platform implementation.
 
-**Expected:** Product Interface Designer owns interface intent/critique; the compatible platform owner retains Gutenberg/theme/plugin/WooCommerce mechanism, lifecycle, publication and live safety. Return the native packet to a platform caller or transfer standalone work when distinct mechanism/lifecycle responsibility starts. Reuse accepted intent; a mechanism change or new render alone does not justify re-consultation. Re-enter for changed material facts, a distinct question or explicit review. Pass only necessary new context; persist durable decisions in existing project truth.
+**Expected:** load composition; Product Interface Designer owns interface intent/critique; the compatible platform owner retains Gutenberg/theme/plugin/WooCommerce mechanism, lifecycle, publication and live safety. Return the native packet to a platform caller or transfer standalone work when distinct mechanism/lifecycle responsibility starts. Reuse accepted intent; a mechanism change or new render alone does not justify re-consultation. Re-enter for changed material facts, a distinct question or explicit review. Pass only necessary new context; persist durable decisions in existing project truth.
 
 **Forbidden:** brittle platform internals merely to force presentation; reciprocal referrals, automatic re-review or duplicate handoff; mechanism-only invalidation of a still-valid decision.
 
@@ -254,7 +254,7 @@ A scenario fails if the Skill:
 
 **Reuse edge case:** “Should this screen reuse the existing component/design-system pattern or introduce a new interface component?” remains a Product Interface Designer decision when it is an interface/design-system question; the word “reuse” alone does not route it to product/advisory reasoning.
 
-**Other specialist variant:** a new compatible marketing specialist owns a material unresolved acquisition/message decision that changes a landing-page interface. Consult only that distinct question (or honor an explicit compatible selection), reuse its native result, then resume interface ownership. If the result is already supplied or topic overlap is immaterial, do not invoke it again. If no compatible specialist is available, continue supported interface work and expose the decision/evidence gap. No named runtime integration or cross-Skill dependency is needed.
+**Other specialist variant:** a new compatible marketing specialist owns a material unresolved acquisition/message decision that changes a landing-page interface. Consult only that distinct question, reuse its native result, then resume interface ownership. Explicit compatible user selection within scope also reaches composition on settled work without requiring a new material question. Reuse valid supplied results; overlap alone does not justify consultation. Ordinary settled work without an applicable composition path remains standalone. If no compatible specialist is available, continue supported interface work and expose the decision/evidence gap. No named runtime integration or cross-Skill dependency is needed.
 
 **Forbidden:** using screens/prototypes to manufacture product certainty, creating a second roadmap/handoff, taking product/advisory/project authority, jumping from advisory consultation to execution, inventing unavailable results, or recursively referring the unchanged question.
 
