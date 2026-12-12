@@ -40,7 +40,7 @@ In the running result, exercise the task from entry to outcome and material reco
 - **Controls and typography:** actual fonts/weights, mixed scripts, readable associated labels/help/errors; inspect field/icon/text clearance, centering, direction, native affordances and focus/selection/status in supported themes. Measure suspected geometry failures.
 - **Layout and reflow:** representative long/localized content, text scaling and narrow/wide compositions preserve information and operation; inspect affected scrolling, overlays, crop and sticky/fixed content.
 - **Navigation and continuity:** exercise relevant local switches, destinations, direct entry and Back/Forward. Observe URL/history, document/region updates, necessary requests/freshness, focus/scroll and draft continuity, not just menu appearance.
-- **State and recovery:** loading, partial/empty data, unavailable actions, errors/retry, success and unsaved or destructive recovery follow the actual product contract. Async updates must not erase valid work or misstate acceptance.
+- **State and recovery:** exercise relevant loading, partial/empty, unavailable, error/retry and success states. In editors check save/preview, clean versus dirty exit, canceled partial creation and retained context; async updates must not erase valid work or misstate acceptance.
 
 Exercise affected orientation/input transitions where supported.
 

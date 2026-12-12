@@ -1,6 +1,6 @@
 # Product Interface Designer
 
-A reusable, provider-neutral AI Skill for designing, building, prototyping, reviewing, and refining user-facing product interfaces across web, mobile, and desktop.
+A reusable, provider-neutral AI Skill for designing, building, prototyping, reviewing, and refining user-facing product interfaces across web, mobile, desktop and messaging interfaces.
 
 Product Interface Designer helps an AI resolve the user's task and interaction structure, choose a coherent product-specific visual direction, and verify the actual experience rather than deliver a technically working but unrefined interface. It can implement authorized UI changes through established mechanisms and support responsive/adaptive behavior, accessibility, design systems, motion, copy, localization and Persian/RTL.
 

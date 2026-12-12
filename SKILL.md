@@ -1,6 +1,6 @@
 ---
 name: product-interface-designer
-description: Design, implement, prototype, review, and refine product interfaces across web, mobile, and desktop. Use for screens, dashboards, landing pages, forms, navigation, targeted UI changes, redesigns, wireframes/mockups, screenshot/reference-led work, visual and interaction design, design systems, accessibility, motion, interface copy, responsive/adaptive behavior, and localization including Persian/RTL. Implement authorized changes through an established mechanism when available; otherwise give actionable design guidance. Preserve existing product/design truth for bounded changes. Exclude standalone branding/graphics and pure backend, infrastructure, data, or deployment work unless it materially changes the interface. When another Skill or owner retains surrounding authority, remain the interface specialist and return control.
+description: Design, implement, prototype, review, and refine product interfaces across web, mobile, desktop and messaging. Use for screens, dashboards, landing pages, forms, navigation, interactive message/button flows, targeted UI changes, redesigns, wireframes/mockups, screenshot/reference-led work, visual and interaction design, design systems, accessibility, motion, interface copy, responsive/adaptive behavior, and localization including Persian/RTL. Implement authorized changes through an established mechanism when available; otherwise give actionable design guidance. Preserve existing product/design truth for bounded changes. Exclude standalone branding/graphics and pure backend, infrastructure, data, or deployment work unless it materially changes the interface. When another Skill or owner retains surrounding authority, remain the interface specialist and return control.
 ---
 
 # Product Interface Designer
@@ -41,7 +41,7 @@ Use this table to select only sections that change the current decision or requi
 | Review/refinement or verification of material interface work | [review.md](references/review.md) |
 | Localization, multiple scripts, RTL/bidi or locale-sensitive numbers, dates, time zones, money, units and sorting | [internationalization.md](references/internationalization.md) |
 | Persian language/script or Iranian-local behavior | [persian-rtl.md](references/persian-rtl.md), alongside applicable general internationalization guidance; RTL alone does not imply Persian/Iran |
-| The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant web, mobile/native or desktop section |
+| The actual target platform changes interaction, semantics, input or layout | [platforms.md](references/platforms.md), only the relevant target section |
 | Novel, complex or consequential interaction, a decision about the fidelity needed to test a prototype, or a material usability, cognitive-burden, learnability or recovery question | [human-factors.md](references/human-factors.md) |
 | Information structure, local versus destination navigation, search/filter/sort/facets, multi-step flows or composite widgets | [information-architecture.md](references/information-architecture.md) |
 | User-facing permission, consent, privacy, consequential choice or deceptive/obstructive behavior | [trust-agency.md](references/trust-agency.md) |

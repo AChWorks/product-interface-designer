@@ -6,7 +6,7 @@ This file owns durable product intent, scope, boundaries, and architecture const
 
 ## 1. Outcome
 
-Build a compact, provider-neutral **product-interface decision Skill** that materially improves the quality of user-facing interfaces across web, mobile, and desktop.
+Build a compact, provider-neutral **product-interface decision Skill** that materially improves the quality of user-facing interfaces across web, mobile, desktop and messaging interfaces.
 
 The Skill should help an AI make better UI/UX decisions, not merely apply visual styling. It should:
 
@@ -38,7 +38,7 @@ The Skill covers, proportionally:
 - accessibility and user-facing trust/privacy/consent behavior;
 - design systems;
 - internationalization/localization, including Persian/RTL;
-- web, mobile/native, and desktop/adaptive reasoning;
+- web, mobile/native, desktop/adaptive and messaging-interface reasoning;
 - AI-mediated and collaborative interface behavior when the product actually contains those concerns;
 - standalone design/review plus authorized UI implementation through established mechanisms, and bounded composition with other Skills.
 

@@ -42,9 +42,11 @@ Search indexing, ranking, storage and backend query design remain outside interf
 
 ## Multi-step flows
 
-Use steps for meaningful sequence, dependencies or review boundaries; do not fragment a short independent form into a wizard. Keep current progress and remaining shape understandable, permit review/edit of earlier choices where allowed, and preserve valid work across errors and ordinary navigation.
+Use steps for real dependencies or review boundaries, not short independent forms. Show progress, branches and remaining work; permit earlier review/edit where allowed. Preserve valid input through errors and interruption; avoid repeated entry unless required.
 
-Avoid making users re-enter information the product already has unless actual security/legal/product rules require it. Make branching understandable and distinguish review from irreversible commitment when consequence warrants it. Define the user-facing result of interruption, expiry, partial completion or resumption from known product behavior.
+For configuration/rule editors, expose the current expression in domain language: nested scope, all/any combinations, operators, units and actual empty/default/unknown meanings. Make common cases direct and complex cases editable without flattening valid semantics. Preserve valid children when changing their combination. Separate saved, draft, active/paused and test/preview state where distinct; navigation or incomplete creation must not silently save/activate a placeholder. Define actual save/autosave effects.
+
+During repeated edits/saves retain object, parent and position. Return directly when harmless; if dirty work would be lost, offer proportionate keep/discard/recovery. Cancel only the intended draft/subtask. Preview/test effects from available authoritative facts, distinct from commitment. Handle expiry, partial completion and resumption from product truth.
 
 ## Complex interaction patterns
 

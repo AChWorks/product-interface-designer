@@ -56,9 +56,9 @@ Inspect icon availability on the actual surface. Reuse a fitting established/nat
 
 ## Controls and interface copy
 
-Controls should expose what will happen and the state needed to decide. Use specific action or destination labels and consistent vocabulary across the action, progress, success and failure. Give prominence according to actual priority and consequence.
+Use consistent labels exposing action, state and consequence. Match control to semantics: binary toggles show state and change; distinct choices/multi-select show options and selection. Offer useful presets without excluding other valid values. Express ordinary choices in readable units/meanings (off, none, unlimited), not required sentinels. Give prominence by priority and consequence.
 
-Group fields by task, not backend schema. Match controls to actual choice/input (e.g. fixed select versus editable suggestion). Associate persistent labels, requirements, help and errors with fields. Align related heights, baselines and icon slots; reserve value space, prefixes/suffixes and native affordances for actual field direction. Size for content/use. Reuse shared primitives, separate independent actions, retain valid input through correction, collect only needed data and expose irreversible outcomes.
+Group fields by task, not schema; distinguish fixed choice from editable suggestion. Associate persistent labels, requirements, help and errors. Align related heights, baselines and icon slots; reserve value space, prefixes/suffixes and native affordances for actual direction. Size for content/use, reuse primitives, separate independent actions, retain valid input and collect only needed data.
 
 Write in the user's domain language while preserving authoritative technical terms and identifiers where simplification would lose accuracy. Put decision-relevant information first. If lengthy instructions mainly explain ordinary controls, simplify the interaction before adding prose. Error, empty, blocked and permission states should offer the next useful step when one exists, without blame. Keep guidance beside its decision and use calm, unambiguous language where consequence or stress matters.
 

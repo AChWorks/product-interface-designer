@@ -8,7 +8,7 @@ The purpose is to test whether the Skill would make the right **routing, ownersh
 
 ## Contents
 
-[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AF: feedback/content/prototype/quality/navigation](#aa-feedback-channel-and-interruption) · [Regression rule](#regression-rule)
+[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AG: feedback/content/prototype/quality/interaction](#aa-feedback-channel-and-interruption) · [Regression rule](#regression-rule)
 
 For a semantic change, inspect every scenario whose trigger, owner, evidence assumption, or forbidden behavior could change. Representation-only edits need only the scenarios whose semantics they touch.
 
@@ -325,6 +325,14 @@ A scenario fails if the Skill:
 **Expected:** decide task/local view versus destination before choosing navigation. Local transient switches preserve draft/selection, avoid URL/history changes, full reload and avoidable fetches while current. Keep meaningful shareable state/addressability, direct entry and Back/Forward, fetching fresh or navigating natively when needed. Preserve focus, native lifecycle, failure/retry and permission semantics. Where capabilities allow, observe real navigation, requests, document identity, URL/history and recovery, not just rendered tabs.
 
 **Forbidden:** a route/reload for every tab, forbidding meaningful URL state, cached stale or unauthorized data, or a universal SPA requirement.
+
+### AG. Nested configuration editor in a constrained interface
+
+**Prompt shape:** an admin edits reusable conditions in an existing messaging product; a rule can contain nested all/any groups, numeric values, paused states and a read-only test. A user also needs to change one simple option repeatedly.
+
+**Expected:** expose current saved versus working state, readable exact grouping, meaningful special values, and controls matched to choice semantics. Provide direct common choices without excluding legitimate alternatives; preserve children on combination changes. Stage incomplete rule/subgroup creation until its actual commit point; cancel without phantom objects. Clean Back and post-save return retain the relevant parent/page; dirty discard preserves the draft if declined. Test/preview does not commit. Reuse actual message/keyboard constraints, concise action labels, current actionable context and valid history; exercise relevant transitions and use available client evidence honestly.
+
+**Forbidden:** unjustified condition depth/count limits, technical sentinel entry for ordinary choices, silent widening or activation, duplicative navigation, confirmation on harmless return, stale controls presented as current, or treating generated button payloads as real-client visual proof.
 
 ## Regression rule
 
