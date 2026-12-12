@@ -16,7 +16,7 @@ Resolve user objects, tasks and relationships before choosing navigation. Distin
 | Open a meaningful independent destination or share/resume a specific state | Addressable state with direct entry, refresh and Back/Forward as applicable; update only needed regions when safely supported |
 | Refresh stale/missing data or cross a real lifecycle/authority boundary | Fetch or navigate as needed; preserve usable context and native semantics, freshness, errors and recovery |
 
-Use tabs for peer views, not unaddressable substitutes for meaningful destinations. Not every menu item is a route. Preserve necessary native form, auth, download and lifecycle semantics; do not prescribe a SPA, framework or cache.
+A tab or menu's appearance does not decide its addressability. Reselecting the active view need not navigate or refetch unless refresh is intended or data needs it. Preserve necessary native form, auth, download and lifecycle semantics; do not prescribe a SPA, framework or cache.
 
 ## Location, scope and return
 
@@ -44,9 +44,9 @@ Search indexing, ranking, storage and backend query design remain outside interf
 
 Use steps for real dependencies or review boundaries, not short independent forms. Show progress, branches and remaining work; permit earlier review/edit where allowed. Preserve valid input through errors and interruption; avoid repeated entry unless required.
 
-For configuration/rule editors, expose the current expression in domain language: nested scope, all/any combinations, operators, units and actual empty/default/unknown meanings. Make common cases direct and complex cases editable without flattening valid semantics. Preserve valid children when changing their combination. Separate saved, draft, active/paused and test/preview state where distinct; navigation or incomplete creation must not silently save/activate a placeholder. Define actual save/autosave effects.
+For configuration/rule editors, expose the current expression in domain language: nested scope, all/any combinations, operators, units and actual empty/default/unknown meanings. Make common cases direct and complex cases editable without flattening valid semantics. Preserve valid children when regrouping or changing their combination; show the resulting meaning before commitment. Separate saved, draft, active/paused and test/preview state where distinct. Stage incomplete creation until its actual valid commit point, rather than saving/activating a placeholder on navigation. Define actual save/autosave effects.
 
-During repeated edits/saves retain object, parent and position. Return directly when harmless; if dirty work would be lost, offer proportionate keep/discard/recovery. Cancel only the intended draft/subtask. Preview/test effects from available authoritative facts, distinct from commitment. Handle expiry, partial completion and resumption from product truth.
+During repeated edits/saves retain object, parent and position. Return directly when harmless; if dirty work would be lost, offer proportionate keep/discard/recovery. Cancel only the intended draft/subtask. Use authoritative facts for preview/test; make its draft or saved version, scope and actual effects clear, distinct from commitment. Handle expiry, partial completion and resumption from product truth.
 
 ## Complex interaction patterns
 

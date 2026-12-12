@@ -16,11 +16,11 @@ Use the relevant sections for product-interface decisions. Change scope and auth
 
 ## Product direction
 
-Trace the user's entry, primary job, decision information, action and resulting state. Remove avoidable steps, repeated input and competing decisions before styling. Keep frequent actions/feedback within reach and reveal secondary complexity when useful. Choose density and prominence from frequency, consequences, content and input context.
+Trace entry, primary job, information needed to decide, action and resulting state. Identify what the user must notice or compare first, what they do repeatedly and what must remain visible to decide safely. Remove avoidable steps, repeated input and competing decisions before styling; reveal secondary complexity without hiding needed context.
 
-For new work, choose type, hierarchy, color, spacing rhythm, imagery and component expression together from product character, brand evidence, real content and use. A console can be dense and distinctive; an introduction spacious and expressive. Aim for contemporary craft, not a prescribed trend. If direction is weak or uncertain, compare relevant alternatives or current references and adapt useful qualities. Use realistic content to expose layout/state problems.
+For a new or redesigned surface, derive a focal hierarchy from the task, product character, brand evidence and content; choose type, color, spacing rhythm, density, imagery and component expression to reinforce it. Frequent operations may value stable comparison and direct actions; first-use or explanatory surfaces may need spacious sequencing. Density, distinctiveness and ornament are independent choices. When direction is uncertain or the expression seems generic or dated for the product, compare relevant current alternatives for the same job; adapt useful qualities instead of copying a visual recipe. Use real or unmistakably representative content to expose layout/state problems.
 
-Reconsider generic layouts or default controls that fail the task/product rather than adding decoration. Preserve intentional character and familiar useful conventions. Each visual device needs meaning, affordance or deliberate expression. Record direction only when shared rationale helps.
+If the main composition of a new or redesigned surface would serve unrelated tasks equally after only swapping names and colors, reconsider its task hierarchy, content and component expression rather than adding decoration. Familiar controls and shared settings patterns remain valuable when they fit. Each strong visual device should contribute meaning, affordance or deliberate character; preserve intentional expression. Record direction only when shared rationale helps.
 
 ## Reference fidelity
 
@@ -38,7 +38,7 @@ Make the intended reading and action order apparent through information order, g
 
 When a surface is confusing, first reduce unnecessary visual competition, remove redundant labels or duplicate actions, and clarify grouping. Keep one dominant action in a decision area unless the task has genuinely co-equal outcomes. Adding another border or heading will not repair an unclear decision model.
 
-Keep actions near context, line widths readable and spacing deliberate. Related labels/values/help/controls belong closer than independent groups; reuse role-based spacing, alignment and optical padding, not identical gaps. Empty space should serve composition. Exercise short/typical/long content and recompose for available space.
+Keep actions near their scope, align recurring roles across the surface and constrain reading widths. Related labels/values/help/controls belong closer than independent groups; reuse role-based spacing, alignment and optical padding, not identical gaps. Avoid nested treatments or empty space that imply false grouping. Recompose for actual available space: preserve the primary task, action and necessary comparison rather than scaling the desktop layout or hiding indispensable content. Choose wrapping, stacking, a meaningful alternate representation or contained scrolling according to the content. Exercise realistic short/long content.
 
 Prefer in-context interaction when it preserves orientation; interrupt only when the decision merits it.
 
@@ -56,9 +56,9 @@ Inspect icon availability on the actual surface. Reuse a fitting established/nat
 
 ## Controls and interface copy
 
-Use consistent labels exposing action, state and consequence. Match control to semantics: binary toggles show state and change; distinct choices/multi-select show options and selection. Offer useful presets without excluding other valid values. Express ordinary choices in readable units/meanings (off, none, unlimited), not required sentinels. Give prominence by priority and consequence.
+Name actions by what they do; show current state separately when the action label alone is ambiguous. Match control to semantics: binary toggles show state and change, single-choice options express exclusion, multi-select expresses independent selection, and commands execute rather than select. Use direct controls for frequent simple changes. Offer useful presets without excluding other valid values. Express ordinary choices in readable units/meanings (off, none, unlimited), not required sentinels. Give prominence by priority and consequence.
 
-Group fields by task, not schema; distinguish fixed choice from editable suggestion. Associate persistent labels, requirements, help and errors. Align related heights, baselines and icon slots; reserve value space, prefixes/suffixes and native affordances for actual direction. Size for content/use, reuse primitives, separate independent actions, retain valid input and collect only needed data.
+Group fields by task, not schema; distinguish fixed choice from editable suggestion. Associate persistent labels, requirements, help and errors. Define coherent control anatomy (label, value/input, affordance, supporting text); align related heights, baselines and icon slots. Reserve actual value space, prefixes/suffixes and native affordances for the field's direction, not merely the page direction. Fix conflicting shared spacing/padding at its owner rather than compensating per control. Size for content/use, reuse primitives, separate independent actions, retain valid input and collect only needed data.
 
 Write in the user's domain language while preserving authoritative technical terms and identifiers where simplification would lose accuracy. Put decision-relevant information first. If lengthy instructions mainly explain ordinary controls, simplify the interaction before adding prose. Error, empty, blocked and permission states should offer the next useful step when one exists, without blame. Keep guidance beside its decision and use calm, unambiguous language where consequence or stress matters.
 
@@ -66,7 +66,7 @@ Write complete localizable messages with variables/counts separate from sentence
 
 ## Data presentation
 
-Choose the representation from the question the data answers.
+Start from the decision the data supports, not the available metrics. Prioritize actionable exceptions, comparison or overview as the job requires. Show material unit, scope, period and freshness; distinguish missing/unknown/partial data from a real zero or empty result. Choose the representation from the question it answers.
 
 | Question | Useful representation |
 | --- | --- |
@@ -94,7 +94,7 @@ Choose feedback by significance, persistence, scope, actionability and interrupt
 
 Do not bury a material failure or recovery action in a disappearing message, or turn routine success into repeated interruption. Exact delivery behavior belongs to the platform; consequential choice and consent belong to [trust-agency.md](trust-agency.md).
 
-Cover states material to the accepted flow: loading/progressive arrival, empty or partial data, overflow, validation/failure/retry, access limits, offline work, unsaved changes, unavailable actions, success and destructive recovery. Explain what happened and the next possible action without inventing backend behavior, permissions or undo.
+Cover material states: loading/progressive arrival, empty or partial data, overflow, validation/failure/retry, access limits, offline work, unsaved changes, unavailable actions, success and destructive recovery. Distinguish an accepted action, in-flight work, confirmed outcome and uncertain acknowledgement where they differ. Offer recovery that matches actual state; neither a delayed response nor a display failure proves an action failed. Do not invent backend behavior, permissions or undo.
 
 For first use, get users to a meaningful action and teach features where they become useful. Empty states or working examples may orient better than a tour. Let experienced users skip education unless a real setup or safety requirement prevents it; do not force an educational sequence before ordinary access.
 

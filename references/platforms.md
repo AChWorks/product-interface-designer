@@ -49,6 +49,6 @@ Use native menus/dialogs/chrome when appropriate. Custom chrome must preserve wi
 
 Use actual host/client affordances (e.g. Telegram), not web assumptions. Separate information from actions; group concise labeled buttons for real client width and mixed scripts, moving lengthy facts to body/details without losing essential values.
 
-Keep the current actionable message identifiable. Choose edit, replacement or new message by conversation order, capability and reliable delivery; avoid duplicate prompts and obsolete controls while preserving history, receipts and work. Reconcile outdated actions against current state; never imply unobserved edit, send or commit.
+Keep the current actionable message identifiable. Choose edit, replacement or new message by conversation order, capability and reliable delivery; avoid duplicate prompts and obsolete controls while preserving history, receipts and work. Acknowledge input promptly through supported host affordances when the result takes time. Reconcile outdated actions against current state and distinguish historical results from live controls; never imply unobserved edit, send or commit.
 
 Exercise the message/input/action journey in supported clients when available. Payload or simulated rendering cannot prove client layout. Retrieve exact host capabilities/limits when material.

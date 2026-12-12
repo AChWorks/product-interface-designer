@@ -1,6 +1,6 @@
 # Interface Review
 
-Review the parts that can change the conclusion. This reference owns evidence, visual/interaction QA, accessibility, motion and obvious interface-performance risks; its sections are selectable concerns, not ordered passes.
+This reference owns evidence, visual/interaction QA and design-time accessibility, motion and interface-performance choices. Apply relevant guidance before a design choice becomes expensive to reverse; select concerns, not ordered passes.
 
 ## Contents
 
@@ -28,7 +28,7 @@ Judge against the accepted outcome, product/design truth, actual platform/locale
 
 Source cannot prove rendered typography/overflow; screenshots cannot prove unseen behavior; automated accessibility checks and working renders cannot establish full accessibility or usability. [human-factors.md](human-factors.md) owns deeper task evidence.
 
-Choose representative content/states/sizes that expose likely failures, not a fixed matrix. Distinguish visual inspection, automated checks and unseen states. Missing capability narrows claims.
+Choose representative content/states/sizes that expose likely failures, not a fixed matrix. An early rendered slice of the actual difficult interaction or composition can discriminate designs better than a fully implemented ideal state. Distinguish visual inspection, automated checks and unseen states. Missing capability narrows claims.
 
 ## Implementation and rendered behavior
 
@@ -36,7 +36,7 @@ Static inspection can reveal unreachable conditional states, inappropriate seman
 
 In the running result, exercise the task from entry to outcome and material recovery, not isolated controls alone. Select acceptance-relevant concerns:
 
-- **Hierarchy and craft:** task and next action apparent; grouping, role-based spacing, alignment, density and component treatment fit direction without clutter/competition.
+- **Hierarchy and craft:** locate the primary information, next action and required comparison without searching through competing visual treatments. Compare with accepted direction, references or neighboring product surfaces where relevant; inspect role-based spacing, alignment, density and component expression, not mere token presence.
 - **Controls and typography:** actual fonts/weights, mixed scripts, readable associated labels/help/errors; inspect field/icon/text clearance, centering, direction, native affordances and focus/selection/status in supported themes. Measure suspected geometry failures.
 - **Layout and reflow:** representative long/localized content, text scaling and narrow/wide compositions preserve information and operation; inspect affected scrolling, overlays, crop and sticky/fixed content.
 - **Navigation and continuity:** exercise relevant local switches, destinations, direct entry and Back/Forward. Observe URL/history, document/region updates, necessary requests/freshness, focus/scroll and draft continuity, not just menu appearance.
@@ -46,7 +46,7 @@ Exercise affected orientation/input transitions where supported.
 
 ## Accessibility and interaction
 
-Use the applicable target-platform accessibility model and current authority for exact requirements. Focus the review on relevant perception, operation and semantics: contrast and non-color meaning, media alternatives, text reflow, meaningful names/roles/states, logical focus order, visible unobscured focus, usable targets, associated errors and exposed status updates.
+Use the applicable accessibility model and current authority for exact requirements. Plan the supported perception and input paths when choosing layout, controls and state transitions, not after styling. Verify relevant contrast/non-color meaning, media alternatives, text reflow, meaningful names/roles/states, logical focus order, visible unobscured focus, usable targets, associated errors and exposed status updates.
 
 Exercise required actions with the actual keyboard, touch or assistive paths available. Essential information must not depend on hover alone. Gesture/drag-only operations need an alternative unless the gesture is genuinely essential. Dialogs, sheets and overlays must handle focus entry, containment and restoration appropriately for their platform without trapping users behind visual layers.
 

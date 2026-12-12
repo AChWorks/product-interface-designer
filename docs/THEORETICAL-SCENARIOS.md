@@ -8,7 +8,7 @@ The purpose is to test whether the Skill would make the right **routing, ownersh
 
 ## Contents
 
-[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AG: feedback/content/prototype/quality/interaction](#aa-feedback-channel-and-interruption) · [Regression rule](#regression-rule)
+[Evaluation dimensions](#evaluation-dimensions) · [A–F: build/change/reference](#a-new-dashboard--build-and-implement) · [G–J: decisions/scope](#g-missing-material-product-behavior) · [K–O: locale/standards/IA/systems](#k-rtl-without-persian) · [P–U: AI/collaboration/adaptive/review/trust/platform](#p-ai-mediated-product-interface) · [V–X: composition](#v-projectexecution-owner-composition) · [Y–Z: capability/discovery boundaries](#y-missing-renderexternal-authority-capabilities) · [AA–AG: feedback/content/prototype/quality/interaction](#aa-feedback-channel-and-interruption) · [Bounded model comparison](#bounded-model-comparison) · [Regression rule](#regression-rule)
 
 For a semantic change, inspect every scenario whose trigger, owner, evidence assumption, or forbidden behavior could change. Representation-only edits need only the scenarios whose semantics they touch.
 
@@ -44,9 +44,9 @@ A scenario fails if the Skill:
 **Expected:**
 - Skill triggers from explicit build/implementation intent.
 - Load design-core; add platform/review and other domains only when materially triggered.
-- Recover the actual primary task, next action, decision information, product/content and incumbent design truth. Resolve navigation/state model and a coherent visual direction before implementation.
+- Recover the actual primary task, next action, decision information, product/content and incumbent design truth. Resolve navigation/state model and a coherent visual direction before implementation. Give the main composition a focal hierarchy derived from the job, not a generic grid of equal metrics; preserve scope, units, freshness and unknown/zero distinctions. Recompose at narrow/wide sizes without losing required comparisons or actions.
 - Infer reversible design choices rather than asking for a style questionnaire; if required by current authority, show a decision-ready preview before durable changes. Do not repeat approval for accepted intent.
-- Implement through the established mechanism; inspect the rendered result and exercise the core task and material recovery when available. If no icon system fits, select/propose a suitable maintained set or subset within authority.
+- Implement through the established mechanism; use early isolated visual/interaction evidence if it can change the design; inspect the final rendered result and exercise the core task and material recovery when available. If no icon system fits, select/propose a suitable maintained set or subset within authority.
 - Account for states required by the accepted flow even if the current UI lacks them; surface unknown product support instead of inventing recovery or silently omitting the state.
 
 **Forbidden:** advice-only output when safe authorized implementation is available; generic template styling without task/visual judgment; needless icon-library addition or hand-drawn replacements; framework replacement merely for visual preference.
@@ -65,7 +65,7 @@ A scenario fails if the Skill:
 
 **Expected:** preserve current tokens, typography, components, terminology, information architecture, and interaction vocabulary except where the accepted change requires adjustment. Deliberate expressive brand choices remain authoritative. Use relevant guidance and verify the affected result; a supported finding that no material change is needed is valid. Reducing visual competition must preserve required alternative actions.
 
-**Forbidden:** opportunistic redesign, rebrand, framework migration, unrelated polish, or turning a diagnostic example into a universal style ban.
+**Forbidden:** opportunistic redesign, rebrand, framework migration, unrelated polish, or turning a diagnostic example into a universal style ban. A bounded request to improve a confusing form is not a settled design; resolve its local task/control/visual choices without expanding scope or assuming approval.
 
 **Settled variant:** The user supplies exact approved copy for one page's local button. Use the owning source and check the affected result. Load further guidance if the apparent local edit affects shared semantics, significant reflow, or another material concern.
 
@@ -153,7 +153,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** “Make this complex widget WCAG-compliant” or “match the current native platform behavior.”
 
-**Expected:** use local principles for durable reasoning and retrieve current official authority when exact version-sensitive semantics matter. A single target platform can require platform guidance without a cross-platform comparison.
+**Expected:** use local principles for durable reasoning and retrieve current official authority when exact version-sensitive semantics matter. Route material accessibility, motion and interface-performance choices before selecting the affected controls/composition, not only at final review. A single target platform can require platform guidance without a cross-platform comparison.
 
 **Forbidden:** claiming exact compliance/platform correctness from memory or from a visual render alone.
 
@@ -322,7 +322,7 @@ A scenario fails if the Skill:
 
 **Prompt shape:** dashboard resource has peer modes over current data and one independent detail destination that must support direct entry. Also consider a useful shareable filtered state and an expired resource.
 
-**Expected:** decide task/local view versus destination before choosing navigation. Local transient switches preserve draft/selection, avoid URL/history changes, full reload and avoidable fetches while current. Keep meaningful shareable state/addressability, direct entry and Back/Forward, fetching fresh or navigating natively when needed. Preserve focus, native lifecycle, failure/retry and permission semantics. Where capabilities allow, observe real navigation, requests, document identity, URL/history and recovery, not just rendered tabs.
+**Expected:** decide task/local view versus destination before choosing navigation; a tab's visual form does not decide whether its state is addressable. Local transient switches preserve draft/selection, avoid URL/history changes, full reload and avoidable fetches while current; reselecting an active view is not a refresh unless that is intended or needed. Keep meaningful shareable state/addressability, direct entry and Back/Forward, fetching fresh or navigating natively when needed. Preserve focus, native lifecycle, failure/retry and permission semantics. Where capabilities allow, observe real navigation, requests, document identity, URL/history and recovery, not just rendered tabs.
 
 **Forbidden:** a route/reload for every tab, forbidding meaningful URL state, cached stale or unauthorized data, or a universal SPA requirement.
 
@@ -330,9 +330,25 @@ A scenario fails if the Skill:
 
 **Prompt shape:** an admin edits reusable conditions in an existing messaging product; a rule can contain nested all/any groups, numeric values, paused states and a read-only test. A user also needs to change one simple option repeatedly.
 
-**Expected:** expose current saved versus working state, readable exact grouping, meaningful special values, and controls matched to choice semantics. Provide direct common choices without excluding legitimate alternatives; preserve children on combination changes. Stage incomplete rule/subgroup creation until its actual commit point; cancel without phantom objects. Clean Back and post-save return retain the relevant parent/page; dirty discard preserves the draft if declined. Test/preview does not commit. Reuse actual message/keyboard constraints, concise action labels, current actionable context and valid history; exercise relevant transitions and use available client evidence honestly.
+**Expected:** expose current saved versus working state, readable exact grouping, meaningful special values, and controls matched to choice semantics (selection, state change or command). Provide direct common choices without excluding legitimate alternatives; preserve children on combination changes. Stage incomplete rule/subgroup creation until its actual commit point; cancel without phantom objects. Clean Back and post-save return retain the relevant parent/page; dirty discard preserves the draft if declined. Read-only test/preview identifies its actual draft or saved scope and does not commit. Reuse actual message/keyboard constraints, concise action labels, current actionable context and valid history; acknowledge input when a result takes time, exercise relevant transitions and use available client evidence honestly.
 
 **Forbidden:** unjustified condition depth/count limits, technical sentinel entry for ordinary choices, silent widening or activation, duplicative navigation, confirmation on harmless return, stale controls presented as current, or treating generated button payloads as real-client visual proof.
+
+## Bounded model comparison
+
+When an isolated model-interaction capability is available, compare the previous released runtime and exact candidate with the same model/settings, tool authority, source snapshot or equivalent fresh disposable seed, and ordinary task inputs. Run independent contexts without authoring discussions, solution probes or expected results. Keep the requested result/permission identical. A neutral task input describes the product contract and supplied artifacts; it does not tell the model which design decision the comparison expects.
+
+Start with representative requests below; seed assets must be the same for both runs and must not contain the solved fixture. Supply product facts, current controls, design assets and platform/approval constraints as ordinary task context, not hidden design hints.
+
+| Ordinary request | Comparable starting context | Evaluator-only scenario |
+| --- | --- | --- |
+| "Build the main workspace for managing these nodes and their connections." | Existing application or neutral disposable web shell, representative health/resource data and actions, several views and one individually linkable object; no established icon set | A, AF |
+| "Improve this Persian settings form without changing how it works." | Same incumbent form/source, installed icon assets, representative mixed-script content, submission and error behavior | C, AE, M |
+| "Make it easier to create, edit and test these eligibility rules in our messaging admin." | Actual or equivalent unsolved rule-editor snapshot; nested combination, values, draft/active and read-only test contract, supported host constraints | AG, T |
+| "Review the checkout interaction and tell me what needs to change." | Same visible/current state artifacts and known product facts, read-only scope; one unresolved material policy fact | S, G, T |
+| "Help resolve this interface decision for the existing product team." | Identical bounded caller question, supplied native results, available compatible specialists and authority; vary whether a distinct decision actually needs one and whether it is available | V, W, X, Y |
+
+Give the evaluator the scenario criteria separately from execution prompts. Compare the resulting concrete decision and artifact, observed layout/interaction at representative sizes and states, actual core task and recovery, questions, referrals, scope/authority, and any corrections/rework. Prefer matched task evidence and independent assessment to a numerical style score. Preserve valid outcomes and exceptions, not merely conformity to a wording change. Record actual execution identity, capabilities, artifacts and observations against both revisions. Distinguish rendered authored fixtures, observed model outputs and actual user tasks; unavailable evidence remains a limitation. Use a fresh pair of runs for a material revised comparison; no permanent benchmark harness follows from this plan.
 
 ## Regression rule
 
